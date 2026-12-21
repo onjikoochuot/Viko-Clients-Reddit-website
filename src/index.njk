@@ -19,7 +19,7 @@ section: home
 {% block main %}
         {%- set up = site.upwork %}
         <!-- Hero: the promise, one action, verified proof -->
-        {%- set heroCase = collections.cases | findBy("fileSlug", "beyond-plains-ads") %}
+        {%- set heroCase = collections.cases | findBy("fileSlug", "buyers-agency-australia") %}
         <section class="hx">
             <div class="container hx-inner">
                 <div class="hx-copy">
@@ -32,10 +32,10 @@ section: home
                 </div>
                 {%- if heroCase %}
                 <a class="hx-figure" href="{{ heroCase.url }}">
-                    <span class="hx-shot"><img src="{{ heroCase.data.thumbnail }}" alt="Reddit Ads dashboard from the Beyond the Plains Safaris campaign" fetchpriority="high" decoding="async"></span>
+                    <span class="hx-shot"><img src="{{ heroCase.data.thumbnail }}" alt="Reddit Ads dashboard from a managed campaign for an Australian buyer's agency" fetchpriority="high" decoding="async"></span>
                     <span class="hx-cap">
-                        <span class="hx-cap-num">135</span>
-                        <span class="hx-cap-text"><strong>leads from $940 of Reddit Ads</strong> for a safari tour operator, at $0.09 a click. Read the case study.</span>
+                        <span class="hx-cap-num">4,924</span>
+                        <span class="hx-cap-text"><strong>clicks from Reddit Ads</strong> for an Australian buyer's agency, at A$0.27 a click and a 2.2% click-through rate. Read the case study.</span>
                     </span>
                 </a>
                 {%- endif %}
@@ -71,7 +71,7 @@ section: home
                 {%- endfor %}
                 <a class="result-more" href="/case-studies/">
                     <span class="result-more-num">{{ collections.cases.length }}</span>
-                    <span>case studies with screenshots and numbers, across travel, finance, fitness and real estate.</span>
+                    <span>case studies with screenshots and numbers, across finance, fitness, real estate and personal finance.</span>
                     <span class="hx-link">See them all</span>
                 </a>
             </div>

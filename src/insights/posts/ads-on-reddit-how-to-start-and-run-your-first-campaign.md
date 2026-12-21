@@ -21,7 +21,7 @@ draft: false
 <h3>Are Reddit paid ads worth the spend?</h3>
 <div data-youtube-video=""><iframe allowfullscreen="" src="https://www.youtube-nocookie.com/embed/5zB1OiM8Ugg?modestbranding=1&amp;rel=1" title="Video"></iframe></div>
 <p>They are worth it for most B2B software, finance, travel, health, and hobby-driven products, because <strong>Reddit users research before they buy</strong>. They are a poor fit when you need instant sales from cold traffic, or when your product has no community around it.</p>
-<p>Expect results to depend on creative and tracking more than on budget. In <a href="https://vikoredditexperts.com/case-studies/beyond-plains-ads">a managed campaign we ran for Beyond the Plains Safaris</a>, Reddit Ads produced 471,707 impressions and 135 leads.</p>
+<p>Expect results to depend on creative and tracking more than on budget. In <a href="https://vikoredditexperts.com/case-studies/buyers-agency-australia">a managed campaign we ran for an Australian buyer's agency</a>, Reddit Ads produced 224,318 impressions and 4,924 clicks at A$0.27 each.</p>
 <blockquote><p>Reddit ads reward relevance to a community, not volume of spend.</p></blockquote>
 <h2>Step 1. Set up your account and tracking</h2>
 <p>Set up the ad account and the Reddit Pixel before you build any ad, because tracking is what makes every later decision measurable. This takes about an hour.</p>

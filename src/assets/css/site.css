@@ -454,7 +454,7 @@ section.container, .results, .pk, .founder, .faq2 { padding-block: clamp(48px, 6
 .insight-card--featured .insight-meta { border-top-color: var(--ink-line); color: var(--on-ink-muted); }
 .insight-card--featured .insight-body .section-kicker { background: var(--accent); }
 
-/* "7 case studies" tile on the home page goes dark */
+/* Case studies count tile on the home page goes dark */
 .result-more { border-color: var(--ink); background: var(--band); }
 .result-more-num { color: var(--on-ink-strong); }
 .result-more > span:nth-child(2) { color: var(--on-ink-muted); }
