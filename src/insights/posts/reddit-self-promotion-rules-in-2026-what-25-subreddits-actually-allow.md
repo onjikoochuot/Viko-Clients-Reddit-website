@@ -10,7 +10,7 @@ attachment_name: Reddit-self-promotion-rules-25-subreddits-2026.docx
 category: Organic growth
 draft: false
 ---
-<p>Scroll LinkedIn for Reddit advice and you'll see the same ratio again and again: give 90% value, promote 10%. <a href="https://www.linkedin.com/posts/romanlakhnyuk_here-are-5-ways-how-to-use-reddit-for-growing-activity-7429952543587221504-JmxXj">One post we read this week</a> said 95/5. It sounds precise. Most subreddits don't use it.</p>
+<p>Scroll LinkedIn for Reddit advice and you'll see the same ratio again and again: give 90% value, promote 10%. <a href="https://www.linkedin.com/posts/romanlakhnyuk_here-are-5-ways-how-to-use-reddit-for-growing-activity-7429952543587221504-JmXj">One post we read this week</a> said 95/5. It sounds precise. Most subreddits don't use it.</p>
 <p>We compared the written rules of 25 subreddits that founders and marketers target, using three sources that read the rules pages directly: <a href="https://reduck.ai/use-cases/subreddits-that-allow-self-promotion">Reduck</a> (read 19 November 2026), <a href="https://okara.ai/blog/subreddits-that-allow-self-promotion">Okara</a> (checked June to September 2026) and <a href="https://leadsrover.io/blog/reddit-self-promotion-rules-by-subreddit">LeadsRover</a>, which classified 11,841 subreddits in August 2026. Where they disagree, we say so.</p>
 <figure><img src="/media/uploads/reddit-self-promotion-rules-in-2026-what-25-subreddits-actually-allow/reddit-self-promotion-rules-25-image-y75ni1.webp" alt="Two-panel meme: LinkedIn advice says 90% value and 10% promotion; r/SaaS rules say one mention every 60 days"><figcaption>The one subreddit here with a number in its rules is far stricter than 10%.</figcaption></figure>
 <h2>The short answer</h2>
