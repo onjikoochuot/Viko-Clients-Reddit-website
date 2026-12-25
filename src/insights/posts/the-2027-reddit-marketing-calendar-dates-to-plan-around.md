@@ -6,7 +6,7 @@ category: Strategy
 author: Elvis Ochuot
 thumbnail: /media/uploads/the-2027-reddit-marketing-calendar-dates-to-plan-around/calendar-cover.webp
 thumbnail_alt: 'Cover graphic: The 2027 Reddit marketing calendar'
-draft: false
+draft: true
 ---
 <p>Reddit has published a 35-page guide asking brands to plan around its communities in 2027 (<a href="https://wersm.com/reddit-wants-brands-planning-around-its-communities-in-2027/">WERSM</a>). A normal marketing calendar tells you when people talk. On Reddit, you also need to know where they talk, and how early you have to show up so you aren't a stranger on the day.</p>
 <p>Here are the 2027 dates worth planning around, the communities that get busy for each, and a simple countdown for every event.</p>

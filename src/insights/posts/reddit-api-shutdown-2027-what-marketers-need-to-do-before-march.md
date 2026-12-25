@@ -6,7 +6,7 @@ category: Strategy
 author: Elvis Ochuot
 thumbnail: /media/uploads/reddit-api-shutdown-2027-what-marketers-need-to-do-before-march/api-shutdown-cover.webp
 thumbnail_alt: 'Cover graphic: Reddit API shutdown 2027, what marketers need to do before March'
-draft: false
+draft: true
 ---
 <p>If your team opens a dashboard every Monday to see what Reddit said about your brand, that dashboard may go quiet in the next three months. Reddit is closing its public Data API, and the first cut-off lands on January 12, 2027.</p>
 <p>Most coverage of this change has been written for developers. This guide is for marketers: the people who rely on tools built on that API without ever touching it.</p>

@@ -6,7 +6,7 @@ category: Marketing tips
 author: Elvis Ochuot
 thumbnail: /media/uploads/how-to-test-chatgpt-ads-in-2027-on-a-small-budget/chatgpt-ads-cover.webp
 thumbnail_alt: 'Cover graphic: How to test ChatGPT ads in 2027 on a small budget'
-draft: false
+draft: true
 ---
 <p>You can now test ChatGPT ads with a small budget, because OpenAI dropped the $50,000 entry barrier and opened a self-serve Ads Manager to US businesses. The catch: it is US only, the tools are still in beta, and the targeting works differently from search keywords.</p>
 <p>This guide walks through a first test step by step, with a worked budget so you can decide if it is worth your money before you spend any.</p>

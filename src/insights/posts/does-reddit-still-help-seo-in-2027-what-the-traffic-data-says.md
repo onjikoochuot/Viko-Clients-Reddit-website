@@ -6,7 +6,7 @@ category: AI search
 author: Elvis Ochuot
 thumbnail: /media/uploads/does-reddit-still-help-seo-in-2027-what-the-traffic-data-says/seo-cover.webp
 thumbnail_alt: 'Cover graphic: Does Reddit still help SEO in 2027?'
-draft: false
+draft: true
 ---
 <p>For two years, adding "reddit" to a Google search was the internet's favourite trick, and Google seemed to agree. Threads ranked for almost everything. Marketers noticed and started treating Reddit as an SEO channel.</p>
 <p>In 2026 that changed. Here is what the data says, where it conflicts, and what Reddit can still do for your search visibility next year.</p>

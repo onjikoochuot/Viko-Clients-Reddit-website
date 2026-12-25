@@ -6,7 +6,7 @@ category: Reddit ads
 author: Elvis Ochuot
 thumbnail: /media/uploads/how-much-do-reddit-ads-cost-in-2027-cpc-cpm-and-real-budgets/ads-cost-cover.webp
 thumbnail_alt: 'Cover graphic: How much do Reddit ads cost in 2027?'
-draft: false
+draft: true
 ---
 <p>Short answer: most Reddit advertisers pay between $0.50 and $4.00 per click, and $3 to $15 per thousand impressions. The middle of the market sits around $1.25 to $1.85 per click and about $6.50 per thousand impressions (<a href="https://www.webtonic.io/blog/franchise-reddit-ads-statistics">Web Tonic</a>, compiling 2026 agency benchmarks).</p>
 <p>The longer answer matters more, because Reddit got more expensive during 2026, and nothing suggests prices fall back in 2027.</p>

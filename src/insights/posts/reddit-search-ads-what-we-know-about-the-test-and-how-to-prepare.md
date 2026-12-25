@@ -6,7 +6,7 @@ category: Reddit ads
 author: Elvis Ochuot
 thumbnail: /media/uploads/reddit-search-ads-what-we-know-about-the-test-and-how-to-prepare/search-ads-cover.webp
 thumbnail_alt: 'Cover graphic: Reddit search ads, what we know about the test and how to prepare'
-draft: false
+draft: true
 ---
 <p>Reddit search ads are real, but most advertisers can't buy them yet. On November 3, 2026, Reddit started testing paid posts on its own search results pages with a small group of eligible advertisers, and it has not said when the placement will open to everyone.</p>
 <p>This page answers the questions we keep hearing about the test, separates what Reddit confirmed from what people are guessing, and ends with an audit you can run today so you are ready when access widens.</p>
