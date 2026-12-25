@@ -23,12 +23,26 @@ Every day, two articles are published to vikoredditexperts.com:
 
 ## Writing rules (from Elvis's writing guides)
 
-- 750 to 1,100 words. Plain, direct, friendly. Short paragraphs. Answer the search question in the first two sentences.
-- Every article must add something new that competing articles lack: a worked calculation, a checklist, a test the reader can run, a comparison table, a local (Kenya/Africa) angle, or a fresh synthesis of conflicting data.
+- 1,300 to 2,000 words (longer guides up to 3,000). Plain, direct, friendly. Short paragraphs.
+- Open with a concrete scene from the reader's world (a real thread, a real date, a moment they recognise), then answer the question within the first two paragraphs and say what the article covers ("This guide...").
+- Every article needs one piece of original research that nobody else has: e.g. run 10 buyer searches through Reddit and log the top results, time when seasonal posts appear, check the rules of 25 subreddits, or use a real Viko campaign from src/case-studies/items/. The Firecrawl provider scrapecreators reddit/search-posts works for Reddit searches (Reddit blocks direct fetches). State the method, date and sample size, and add a caveat paragraph.
+- Also add something practical that competing articles lack: a worked calculation, a checklist, a test the reader can run, a comparison table, a local (Kenya/Africa) angle, or a fresh synthesis of conflicting data.
 - Banned words: delve, crucial, leverage, robust, landscape, valuable, moreover, ensure/ensuring, seamless, game-changer, unlock, elevate, furthermore, in today's fast-paced, navigate (as a metaphor), realm, tapestry, testament, pivotal.
 - Don't use the "not just X but Y" construction. No em dashes or en dashes. Straight quotes only (' and ").
 - Disclose caveats. Label examples as examples and assumptions as assumptions.
 - Author: Elvis Ochuot. First person plural ("we") is fine for Viko's views. Never claim experiences, results or clients that aren't sourced.
+
+## House standard (study these before writing)
+
+Read build-reddit-authority-without-direct-promotion.md, how-to-market-on-reddit-without-getting-banned-the-2026-guide.md and reddit-search-ads-what-we-know-about-the-test-and-how-to-prepare.md in full first. Elvis rejected six articles on 2026-12-25 that ignored this standard (short, news-summary style, black-panel covers, stick-figure memes). Every article must have:
+
+- Named, specific examples (real brands, real threads with URLs, executive quotes with the speaker).
+- A YouTube embed, not a plain link: `<div data-youtube-video=""><iframe allowfullscreen="" src="https://www.youtube-nocookie.com/embed/VIDEO_ID?modestbranding=1&amp;rel=1" title="..."></iframe></div>` followed by `<p>Above: ...</p>`.
+- At least one link card: `<div class="link-card" data-url="https://vikoredditexperts.com/insights/<slug>/" data-title="..." data-description="..."><a href="...">...</a></div>`, and one callout: `<div class="callout callout--info"><p>...</p></div>`.
+- Internal links as full URLs (https://vikoredditexperts.com/insights/<slug>/), 3 or more, to live posts only.
+- A "Frequently asked questions" h2 with 3 or 4 h3 questions at the end.
+- Article A ends with a natural link to the matching package (/packages/organic/, /packages/ambassador/, /packages/ads/, /packages/audit/, /packages/thread-watch/) and `<div class="article-cta"><a class="btn btn-primary btn-lg" href="/packages/...">...</a></div>`. Article B has no Reddit pitch and no CTA button.
+- Before publishing, build the site, serve _site locally, take a full-page Playwright screenshot of the article and look at it. If it doesn't look as good as the three posts above, fix it before publishing.
 
 ## File format
 
@@ -53,12 +67,12 @@ Article B uses the category "Marketing tips" or "Marketing news". Article A uses
 
 ## Images (3 per article, original only)
 
-Make a cover, one chart or diagram, and one original cartoon or meme. Never use copyrighted meme templates, characters, logos or photos of real people. Render HTML/SVG with headless google-chrome at 1600x900 and save as .webp in `src/media/uploads/<slug>/`. `content-system/image-example.py` is a working example to adapt. Fonts come from npm `@fontsource/newsreader` and `@fontsource/inter`, installed in a temp folder, with FONT_DIR_HERE replaced by the path. Brand colours: paper #f6f4ef, ink #1d1b17, accent #d94d2b, muted #5a5448, line #d9d4ca, card #fffefa, red #b93b20, green #2f6b4f. Look at each image before publishing (Read the PNG). Fix any text that overflows or is clipped.
+Make one cover (1440x810) and two infographics (1600 wide, height fitted to content, no empty space or clipping). No cartoons, stick figures or memes, and never a dark/black block. Match the style of the existing covers and diagrams exactly: light paper background, "VIKO." mark (top left on covers, bottom right on diagrams), an uppercase accent kicker, Newsreader weight 500 (not bold) titles with one italic accent word, thin dark-bordered cards with small radius, and on covers a small interface mock on the right (search bar, ad card, dashboard tiles, thread card) plus a one-line subtitle at the bottom. `content-system/image-example.py` holds the helpers and the approved example: install `@fontsource/newsreader` and `@fontsource/inter` in a temp folder and replace FONT_DIR_HERE with its node_modules/@fontsource path. Look at every PNG before publishing (Read it). Fix any overflow, clipping or empty space.
 
 ## Checks before publishing
 
 - Scan for banned words, em/en dashes and curly quotes. The result must be zero.
-- Check word count. Every internal link must point to an existing post.
+- Check word count. Every internal link must point to an existing post with draft: false.
 - `npm ci && npm run build` must succeed.
 - Append both entries to `content-system/topic-log.md`: date | track (A/B) | slug | format | subtopic | main keyword.
 
