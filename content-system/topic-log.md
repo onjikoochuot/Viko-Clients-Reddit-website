@@ -6,9 +6,9 @@ date | track | slug | format | subtopic | main keyword
 2026-11 | A | why-your-helpful-reddit-posts-get-removed-while-obvious-ads-stay-up | FAQ answer | removals and moderation | reddit posts removed
 2026-11 | A | who-should-own-reddit-marketing-in-your-company | opinion with evidence | team ownership | who should own reddit marketing
 2026-12-01 | A | reddit-marketing-in-2027-five-changes-to-plan-for-now | news explainer | 2027 trends | reddit marketing 2027
-2026-12-25 | A | reddit-api-shutdown-2027-what-marketers-need-to-do-before-march | checklist | API and social listening | reddit api shutdown 2027
+2026-12-25 | A | reddit-api-shutdown-2027-what-marketers-need-to-do-before-march | checklist | API and social listening | reddit api shutdown 2027 | deleted (duplicate of reddit-marketing-in-2027)
 2026-12-25 | A | how-much-do-reddit-ads-cost-in-2027-cpc-cpm-and-real-budgets | data/benchmarks | ads cost | reddit ads cost 2027
-2026-12-25 | A | does-reddit-still-help-seo-in-2027-what-the-traffic-data-says | myth-busting | SEO and AI search | reddit seo 2027
+2026-12-25 | A | does-reddit-still-help-seo-in-2027-what-the-traffic-data-says | myth-busting | SEO and AI search | reddit seo 2027 | deleted (duplicate of reddit-marketing-in-2027)
 2026-12-25 | A | the-2027-reddit-marketing-calendar-dates-to-plan-around | calendar/dates | seasonal planning | reddit marketing calendar 2027
 earlier | A | (older posts: agencies compared, ads setup, AI SEO/LLM indexing, authority, community trust, reputation management, content funnels, karma) | various | see src/insights/posts | -
 2026-12-25 | A | reddit-search-ads-what-we-know-about-the-test-and-how-to-prepare | FAQ answer | search ads placement | reddit search ads

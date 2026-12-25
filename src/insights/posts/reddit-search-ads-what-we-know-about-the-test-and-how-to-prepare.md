@@ -6,7 +6,7 @@ category: Reddit ads
 author: Elvis Ochuot
 thumbnail: /media/uploads/reddit-search-ads-what-we-know-about-the-test-and-how-to-prepare/reddit-search-ads-cover.webp
 thumbnail_alt: 'Cover graphic: Reddit search ads, what we know about the test'
-draft: true
+draft: false
 ---
 <p>Someone opens the Reddit app, types "best CRM for a small business" and starts reading. Until this autumn, nothing on that results page was for sale. Every thread was there because Reddit's search thought it matched, and the only way a brand could appear was to be part of the conversation.</p>
 <p>That is starting to change. On November 3, 2026, Reddit began testing ads on its own search results pages with a small group of advertisers. This guide covers what Reddit has confirmed, what is still unknown, and what we found when we ran ten buyer searches through Reddit to see what those ads will sit next to.</p>
