@@ -5,6 +5,16 @@ Every day, two articles are published to vikoredditexperts.com:
 - **Article A (Reddit):** Reddit marketing, Reddit ads, Reddit and SEO/AI search, subreddit rules, community building, Reddit news.
 - **Article B (general marketing):** useful to any marketer, with no Reddit pitch. Examples: email, SEO, AI tools, LinkedIn, TikTok, YouTube, copywriting, pricing pages, analytics, branding, ad platform news, marketing industry news, campaign breakdowns, memes and culture, career advice for marketers, small-business marketing, Africa and Kenya marketing. Mention Reddit at most once, and only if it fits naturally.
 
+## Daily trend scan (do this first, every run)
+
+Every article must come from what is happening now, not from a fixed list. Before picking topics, spend the first part of the run on a fresh scan and save it as `content-system/scans/YYYY-MM-DD.md` (topic, source link, why it is hot):
+
+1. **What's hot on Reddit today.** Use Firecrawl `alexandria_library_read` with provider `scrapecreators`, capability `reddit/subreddit-posts` (sort hot or top, timeframe day or week) and `reddit/search-posts` (timeframe day or week, trim true). Check at least: r/marketing, r/socialmedia, r/digital_marketing, r/SEO, r/PPC, r/RedditAds, r/redditstock, r/ModSupport, r/entrepreneur, r/smallbusiness, plus r/kenya for local angles. Note posts with unusual comment counts, complaints, platform changes and viral campaigns.
+2. **Marketing news from the last 72 hours.** Web search for platform updates (Reddit, Google, Meta, TikTok, LinkedIn, YouTube, X, OpenAI), ad industry news, agency moves, viral campaigns and controversies. Use dated sources only.
+3. **Search demand.** Check Google "People also ask" and autocomplete for the two strongest candidates.
+
+Then pick Article A and Article B from the scan. Prefer a story from the last 72 hours with clear search interest. Use an evergreen topic only if nothing fresh fits, and even then hook it to something from the scan. Each article must mention at least one item from that day's scan, with its date.
+
 ## Pick topics that rank and never repeat
 
 1. Read `content-system/topic-log.md` and list every file in `src/insights/posts/`. Never write a topic, angle or main keyword that is already covered or very close to one. Similar titles count as repeats.
