@@ -13,3 +13,4 @@ date | track | slug | format | subtopic | main keyword
 earlier | A | (older posts: agencies compared, ads setup, AI SEO/LLM indexing, authority, community trust, reputation management, content funnels, karma) | various | see src/insights/posts | -
 2026-12-25 | A | reddit-search-ads-what-we-know-about-the-test-and-how-to-prepare | FAQ answer | search ads placement | reddit search ads
 2026-12-25 | B | how-to-test-chatgpt-ads-in-2027-on-a-small-budget | how-to guide | AI chatbot advertising | chatgpt ads
+2026-12-27 | A | how-to-run-a-reddit-ama-for-your-brand-what-20-amas-from-2026-show | data/benchmarks | AMAs | reddit ama for brands

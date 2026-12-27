@@ -1,12 +1,12 @@
 ---
 title: 'How to run a Reddit AMA for your brand: what 20 AMAs from 2026 show'
 description: How to run a Reddit AMA for your brand in 2027, where to host it, how to write the title, and what 20 founder and company AMAs from 2026 tell you to do.
-date: '2026-12-28'
+date: '2026-12-27'
 category: Community
 author: Elvis Ochuot
 thumbnail: /media/uploads/how-to-run-a-reddit-ama-for-your-brand-what-20-amas-from-2026-show/brand-ama-cover.webp
 thumbnail_alt: 'Cover graphic: How to run a Reddit AMA for your brand'
-draft: true
+draft: false
 ---
 <p>On February 3, 2012, Woody Harrelson logged on to Reddit to promote his film Rampart. Fans asked about his life, his other roles and his views. His account kept steering every answer back to the film, and he left soon after. Users called it "the worst AMA of all time," and some said they would now skip the movie (<a href="https://m.huffpost.com/us/entry/1257871/comments">HuffPost</a>).</p>
 <p>Fourteen years later, brands still make the same mistake. They treat an AMA (Ask Me Anything) as a press release with comments. This guide covers how to run one that works for a company in 2027: where to host it, how to prepare, how to write the title, and what we learned from looking at 20 founder and company AMAs posted on Reddit in 2026.</p>
