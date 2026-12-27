@@ -7,13 +7,64 @@ Every day, two articles are published to vikoredditexperts.com:
 
 ## Daily trend scan (do this first, every run)
 
-Every article must come from what is happening now, not from a fixed list. Before picking topics, spend the first part of the run on a fresh scan and save it as `content-system/scans/YYYY-MM-DD.md` (topic, source link, why it is hot):
+Every article is fresh bread: baked from what is happening today, never from a fixed list, and never like any earlier article. Spend the first part of every run on this scan, and save it as `content-system/scans/YYYY-MM-DD.md` with 15 to 30 candidate stories (headline, source link, date, region, why it is hot).
 
-1. **What's hot on Reddit today.** Use Firecrawl `alexandria_library_read` with provider `scrapecreators`, capability `reddit/subreddit-posts` (sort hot or top, timeframe day or week) and `reddit/search-posts` (timeframe day or week, trim true). Check at least: r/marketing, r/socialmedia, r/digital_marketing, r/SEO, r/PPC, r/RedditAds, r/redditstock, r/ModSupport, r/entrepreneur, r/smallbusiness, plus r/kenya for local angles. Note posts with unusual comment counts, complaints, platform changes and viral campaigns.
-2. **Marketing news from the last 72 hours.** Web search for platform updates (Reddit, Google, Meta, TikTok, LinkedIn, YouTube, X, OpenAI), ad industry news, agency moves, viral campaigns and controversies. Use dated sources only.
-3. **Search demand.** Check Google "People also ask" and autocomplete for the two strongest candidates.
+1. **Social platforms.**
+   - **Reddit:** use Firecrawl `alexandria_library_read` with provider `scrapecreators`, capabilities `reddit/subreddit-posts` (hot or top, timeframe day or week) and `reddit/search-posts` (timeframe day or week, trim true). Check r/marketing, r/socialmedia, r/digital_marketing, r/SEO, r/PPC, r/RedditAds, r/redditstock, r/ModSupport, r/entrepreneur, r/smallbusiness, r/advertising, r/kenya.
+   - **YouTube:** Firecrawl search limited to youtube.com for this week's marketing and platform videos.
+   - **X, Facebook, Instagram, TikTok, LinkedIn, WeChat:** these usually block direct reading, so use web and news search for what is trending or newly announced on each, as reported by the sources below. Never claim you read a post you did not open.
+2. **At least 12 news sources across regions**, each checked for the last 72 hours (search `site:` or the outlet name plus marketing, advertising, social media, AI, Reddit):
+   - **US:** Reuters, AP, CNBC, The Verge, TechCrunch, Adweek, Ad Age, Marketing Brew, Search Engine Land, Search Engine Journal.
+   - **Canada:** CBC, The Globe and Mail, Strategy (strategyonline.ca).
+   - **UK:** BBC, The Guardian, Campaign, Marketing Week, The Drum.
+   - **Europe:** Euronews, Politico Europe (EU digital and ad rules), Sifted.
+   - **China and Asia:** South China Morning Post, Caixin Global, KrASIA, Nikkei Asia.
+   - **Africa:** Business Daily Africa, Nation, TechCabal, Techpoint Africa.
+   Rotate which outlets you lean on, so the mix changes day to day.
+3. **Search demand.** Check Google "People also ask" and autocomplete for the 3 strongest candidates.
 
-Then pick Article A and Article B from the scan. Prefer a story from the last 72 hours with clear search interest. Use an evergreen topic only if nothing fresh fits, and even then hook it to something from the scan. Each article must mention at least one item from that day's scan, with its date.
+Then pick Article A and Article B from the scan:
+- Prefer a story from the last 72 hours with clear search interest.
+- Use an evergreen topic only when nothing fresh fits, and even then hook it to a dated item from the scan.
+- Each article must cite at least one item from that day's scan, with its date.
+- Topics must differ from every earlier post: different story, angle and main keyword. Check the log and the scans folder.
+
+## Look ahead in every article
+
+People also search for what is coming. Every article includes a short "What to watch" part: dated events, launches, deadlines, rule changes or seasonal moments in the next few days, weeks or one to two months that relate to the topic, each with a source. About 1 in 4 articles should be fully forward-looking. These target a search that will rise soon, such as an upcoming platform deadline, a holiday or a big event, and should be published before the rise.
+
+## Give more than we take
+
+Keep the split at 1 Reddit article and 1 general marketing article every day. The general article (B) is pure value: no pitch, no package link, and Reddit at most once.
+
+## How Article A connects to Viko
+
+Article A doesn't end with a one-line plug. It ends with a natural, specific section of 150 to 250 words, headed something like "How we would approach this" or "If you want help with this". That section:
+- explains how Viko would handle this exact situation, step by step, tied to the article's topic (for example, which communities we would check first, how the labelled account would take part, what we would measure in week one and month one);
+- names the matching package (/packages/organic/, /packages/ambassador/, /packages/ads/, /packages/audit/, /packages/thread-watch/) and says honestly who it fits and who it doesn't;
+- reads like advice from a person, not an ad, and never invents results, clients or numbers (a real case from src/case-studies/items/ is fine).
+
+The CTA button follows that section.
+
+## Memes and relatable humour
+
+Article B should usually include one original, relatable joke graphic that marketers will want to share: "what the client asked for vs what they meant", a mock chat between a marketer and their boss, "my content calendar vs reality", a chart that tells a joke, a fake notification or a fake inbox. Article A can include one when it fits.
+- Only original designs, in Viko's style, polished: no stick figures and no meme templates.
+- No copyrighted characters, logos used as jokes, or photos of real people.
+- Never imitate a real person's or brand's account. Fictional names only, labelled as illustrations.
+
+## Thumbnails: rotate the style
+
+Don't make every cover the same. Rotate between:
+- a meme-style cover (an original joke graphic);
+- a big-number stat cover;
+- a mock-up of the thing being discussed (a post, an ad, a search page or an app screen, with fictional names);
+- a bold type-only cover;
+- an illustration-style scene built in HTML/SVG;
+- a chart cover;
+- a before/after split.
+
+Use a different style from the last 3 covers in the log. Add the cover style as a seventh column when you append to topic-log.md. Covers still use Viko's colours and fonts, and must read clearly as a small card.
 
 ## Pick topics that rank and never repeat
 
