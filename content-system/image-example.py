@@ -1,18 +1,21 @@
+# Fonts (chosen by Elvis 2026-12-28): Young Serif for titles (400 only, no italic: accent word in colour), Instrument Sans for labels.
+# npm i @fontsource/young-serif @fontsource/instrument-sans in a temp folder, then set F.
 import os,subprocess
 from PIL import Image
 F='FONT_DIR_HERE'
 OUT='/home/claude/viko-clients-reddit-website/src/media/uploads/'
-CSS=f"""@font-face{{font-family:N;src:url({F}/newsreader/files/newsreader-latin-500-normal.woff2);font-weight:500}}
-@font-face{{font-family:N;src:url({F}/newsreader/files/newsreader-latin-500-italic.woff2);font-weight:500;font-style:italic}}
-@font-face{{font-family:I;src:url({F}/inter/files/inter-latin-400-normal.woff2);font-weight:400}}
-@font-face{{font-family:I;src:url({F}/inter/files/inter-latin-500-normal.woff2);font-weight:500}}
-@font-face{{font-family:I;src:url({F}/inter/files/inter-latin-600-normal.woff2);font-weight:600}}
+CSS=f"""@font-face{{font-family:N;src:url({F}/young-serif/files/young-serif-latin-400-normal.woff2)}}
+@font-face{{font-family:N;src:url({F}/instrument-sans/files/instrument-sans-latin-600-normal.woff2);unicode-range:U+0030-0039}}
+@font-face{{font-family:I;src:url({F}/instrument-sans/files/instrument-sans-latin-400-normal.woff2);font-weight:400}}
+@font-face{{font-family:I;src:url({F}/instrument-sans/files/instrument-sans-latin-500-normal.woff2);font-weight:500}}
+@font-face{{font-family:I;src:url({F}/instrument-sans/files/instrument-sans-latin-600-normal.woff2);font-weight:600}}
 *{{margin:0;padding:0;box-sizing:border-box}}
 body{{background:#f6f4ef;color:#1d1b17;font-family:I;overflow:hidden}}
 .wrap{{position:relative;padding:56px 60px 70px}}
 .kick{{font:600 15px I;letter-spacing:.14em;text-transform:uppercase;color:#c4421f}}
 .h{{font:500 40px/1.15 N;letter-spacing:-.02em;margin-top:10px}}
-em{{font-style:italic;color:#c4421f}}
+em{{font-style:normal;color:#c4421f}}
+.h,.N{{font-variant-numeric:lining-nums}}
 .card{{background:#fffefa;border:2px solid #1d1b17;border-radius:8px}}
 .mut{{color:#5a5448}}
 .mark{{position:absolute;right:60px;bottom:26px;font:600 15px I;letter-spacing:.08em}}
@@ -31,7 +34,7 @@ def cover(slug,name,kicker,cat,title,sub,mock):
     body=f'''<div style="position:absolute;left:190px;top:40px;font:600 16px I;letter-spacing:.08em">VIKO<b style="color:#c4421f">.</b></div>
 <div class=kick style="position:absolute;left:190px;top:110px;color:#5a5448">{kicker}</div>
 <div style="position:absolute;left:190px;top:150px;width:500px"><div class=kick>{cat}</div>
-<div style="font:500 74px/1.04 N;letter-spacing:-.03em;margin-top:18px;text-wrap:balance">{title}</div></div>
+<div style="font:400 112px/1.0 N;letter-spacing:-.03em;margin-top:18px;text-wrap:balance">{title}</div></div>
 <div style="position:absolute;left:735px;top:80px;width:515px">{mock}</div>
 <div class=mut style="position:absolute;left:190px;bottom:50px;width:500px;font:400 20px/1.4 I">{sub}</div>'''
     return render(slug,name,body,1440,810)

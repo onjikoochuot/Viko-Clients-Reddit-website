@@ -86,9 +86,29 @@ Start from an idea, not a layout. A cover should add an opinion about the articl
 - One focal object. Two or three elements at most. Cut anything that doesn't serve the idea.
 - Real-looking objects beat abstract shapes: post cards, files, receipts, sticky notes, phones, charts. Add depth with a small rotation (1 to 5 degrees), soft shadow and overlap, so it doesn't look like a flat template.
 - Mock-ups use fictional names (r/yourbrand, Acme Strings, *.example domains) and a small "Illustration" label.
-- Headline 70 to 80px on the 1440x810 canvas, at most 9 words. Subtitle at most 10 words. Text under about 40px is decoration in small previews (html2img og:image guide).
+- **Cover text is a hook, not the title.** The title already sits next to the card, so the cover says something it doesn't: 2 to 5 words, a punchline, number, stance or question (Adobe; Mark Studios' study of 487 big-channel thumbnails found most text thumbnails added words rather than repeating the title; vidIQ's 500-thumbnail study had a median of 5 words). Use numerals ("7", not "seven", NN/g). A slightly negative or tension-led hook is fine ("Built it. Nobody came."); never promise what the article doesn't deliver. The small subtitle line may carry the actual question or title in under 10 words.
+- **Typography (Elvis chose 2026-12-28):** Young Serif 400 for the hook at 100 to 130px, 2 or 3 lines, slight negative tracking (-0.02 to -0.03em). Young Serif has only old-style numerals (its 1 looks like a small I), so set every big number, stat and date in Instrument Sans 600 instead. image-example.py also maps digits inside Young Serif text to Instrument Sans with a unicode-range rule. Instrument Sans for kicker (600, uppercase, +0.1em tracking), labels and subtitle (at least 20px). One emphasis device only: the accent colour on one word. Sentence case, no hyphenation. Text under about 40px is decoration in small previews (html2img); check contrast at 4.5:1 for small text and 3:1 for large text (WCAG).
+- **Uniqueness comes from habits, not just the font:** always the same hook position, the same accent-coloured last word or number, the VIKO mark top left, light paper, and one real-looking object with a slight tilt and soft shadow.
 - Faces aren't needed; in business niches they don't reliably help (Search Engine Journal on YouTube data), and we never use photos of real people.
 - No single trick wins: in 10,280 YouTube thumbnails, faces, arrows and colours barely separated hits from normal videos (1of10). The concept and clarity do the work.
+
+**Match the cover to the article format:**
+
+| Format | Cover approach | Example hook |
+|---|---|---|
+| How-to guide | numbered path to an outcome | Brief to live in 5 steps |
+| Data/benchmarks | one huge number or a simple chart from our research | 61 of 100 were fresh |
+| News explainer | date label plus the consequence | What changes on Jan 15 |
+| Comparison | split halves | Retainer or project? |
+| Checklist/template | a ticked sheet fragment | 12 checks first |
+| Myth-busting | the claim struck through | Post daily (struck) |
+| Case breakdown | annotated mock-up or before/after | Not the customer talking |
+| Calendar/dates | big date blocks | Plan Q1 now |
+| Glossary | dictionary-entry layout | CAC, defined |
+| Opinion | big stance line | Built it. Nobody came. |
+| Tool roundup | grid of fictional tool tiles | 9 tools, ranked |
+| FAQ | one real question in a search bar | What should SEO cost? |
+| Mistakes list | a numeral with crossed items | 5 budget leaks |
 
 **Safe zone (from our own CSS, checked 2026-12-28):** insight cards crop to 16:9 from the top, and related cards on mobile crop to 4:3, which removes about 180px from each side of a 1440x810 cover. Keep the VIKO mark, kicker, title and focal object between x=190 and x=1250. Social previews (1.91:1) show the full width, and X can overlay the bottom left, so keep the subtitle short.
 
@@ -156,7 +176,7 @@ Article B uses the category "Marketing tips" or "Marketing news". Article A uses
 
 ## Images (3 per article, original only)
 
-Make one cover (1440x810) and two infographics (1600 wide, height fitted to content, no empty space or clipping). No stick figures, crude cartoons or meme templates, and never a dark/black block. Polished original joke graphics are welcome as described in "Memes and relatable humour", and cover styles rotate as described in "Thumbnails: rotate the style". Whatever the style, keep the house look: light paper background, "VIKO." mark (top left on covers, bottom right on diagrams), an uppercase accent kicker, Newsreader weight 500 (not bold) titles with one italic accent word, thin dark-bordered cards with small radius, and, for mock-up covers, a small interface mock on the right (search bar, ad card, dashboard tiles, thread card) plus a one-line subtitle at the bottom. `content-system/image-example.py` holds the helpers and the approved example: install `@fontsource/newsreader` and `@fontsource/inter` in a temp folder and replace FONT_DIR_HERE with its node_modules/@fontsource path. Look at every PNG before publishing (Read it). Fix any overflow, clipping or empty space.
+Make one cover (1440x810) and two infographics (1600 wide, height fitted to content, no empty space or clipping). No stick figures, crude cartoons or meme templates, and never a dark/black block. Polished original joke graphics are welcome as described in "Memes and relatable humour", and cover styles rotate as described in "Thumbnails: rotate the style". Whatever the style, keep the house look: light paper background, "VIKO." mark (top left on covers, bottom right on diagrams), an uppercase accent kicker, Young Serif titles with one accent word in the accent colour (Young Serif has no italic, so never fake one), Instrument Sans for labels and body text, thin dark-bordered cards with small radius, and, for mock-up covers, a small interface mock on the right (search bar, ad card, dashboard tiles, thread card) plus a one-line subtitle at the bottom. `content-system/image-example.py` holds the helpers and the approved example: install `@fontsource/young-serif` and `@fontsource/instrument-sans` in a temp folder and replace FONT_DIR_HERE with its node_modules/@fontsource path. Look at every PNG before publishing (Read it). Fix any overflow, clipping or empty space.
 
 ## Checks before publishing
 
