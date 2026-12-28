@@ -134,14 +134,16 @@ Start from an idea, not a layout. A cover should add an opinion about the articl
 
 ## Writing rules (from Elvis's writing guides)
 
+**Randomise everything (Elvis, 2026-12-28).** Before writing, run `python3 content-system/dice.py` and follow the recipe it rolls for each article: opening, voice register (including Reddit-casual about 1 in 4), structure, title pattern, FAQ style, ending, Viko-section style and the two infographic styles. Read `content-system/VARIETY.md` for the options and the list of AI patterns to never use, and log both articles in `content-system/variety-log.md`. Where a rule below names one way of doing something (an opening, a voice), treat it as one option, not the default.
+
 - 1,300 to 2,000 words (longer guides up to 3,000). Plain, direct, friendly. Short paragraphs.
-- Open with a concrete scene from the reader's world (a real thread, a real date, a moment they recognise), then answer the question within the first two paragraphs and say what the article covers ("This guide...").
+- Open the way the dice say (VARIETY.md), then answer the question within the first two paragraphs. Saying what the article covers is optional; vary how you do it, and never start it with "This guide" twice in a row.
 - Every article needs one piece of original research that nobody else has: e.g. run 10 buyer searches through Reddit and log the top results, time when seasonal posts appear, check the rules of 25 subreddits, or use a real Viko campaign from src/case-studies/items/. The Firecrawl provider scrapecreators reddit/search-posts works for Reddit searches (Reddit blocks direct fetches). State the method, date and sample size, and add a caveat paragraph.
 - Also add something practical that competing articles lack: a worked calculation, a checklist, a test the reader can run, a comparison table, a local (Kenya/Africa) angle, or a fresh synthesis of conflicting data.
 - Banned words: delve, crucial, leverage, robust, landscape, valuable, moreover, ensure/ensuring, seamless, game-changer, unlock, elevate, furthermore, in today's fast-paced, navigate (as a metaphor), realm, tapestry, testament, pivotal.
 - Don't use the "not just X but Y" construction. No em dashes or en dashes. Straight quotes only (' and ").
 - Disclose caveats. Label examples as examples and assumptions as assumptions.
-- Author: Elvis Ochuot. First person plural ("we") is fine for Viko's views. Never claim experiences, results or clients that aren't sourced.
+- Author: Elvis Ochuot. "We" for Viko's views, or "I" when the dice roll the founder voice. Never claim experiences, results or clients that aren't sourced.
 
 ## House standard (study these before writing)
 
