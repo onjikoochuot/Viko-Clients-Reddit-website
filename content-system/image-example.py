@@ -26,13 +26,14 @@ def render(slug,name,body,w=1600,h=900):
     Image.open(tmp+'.png').convert('RGB').save(OUT+slug+f'/{name}.webp','WEBP',quality=88)
     return tmp+'.png'
 MARK='<div class=mark>VIKO<b>.</b></div>'
+# Cover layout keeps everything inside x=190..1250 so the 4:3 mobile crop works (see PLAYBOOK, Cover craft).
 def cover(slug,name,kicker,cat,title,sub,mock):
-    body=f'''<div style="position:absolute;left:40px;top:34px;font:600 15px I;letter-spacing:.08em">VIKO<b style="color:#c4421f">.</b></div>
-<div class=kick style="position:absolute;right:40px;top:34px">{kicker}</div>
-<div style="position:absolute;left:40px;top:150px;width:760px"><div class=kick>{cat}</div>
-<div style="font:500 76px/1.08 N;letter-spacing:-.03em;margin-top:18px;text-wrap:balance">{title}</div></div>
-<div style="position:absolute;right:40px;top:150px;width:520px">{mock}</div>
-<div class=mut style="position:absolute;left:40px;bottom:44px;font:400 19px I">{sub}</div>'''
+    body=f'''<div style="position:absolute;left:190px;top:40px;font:600 16px I;letter-spacing:.08em">VIKO<b style="color:#c4421f">.</b></div>
+<div class=kick style="position:absolute;left:190px;top:110px;color:#5a5448">{kicker}</div>
+<div style="position:absolute;left:190px;top:150px;width:500px"><div class=kick>{cat}</div>
+<div style="font:500 74px/1.04 N;letter-spacing:-.03em;margin-top:18px;text-wrap:balance">{title}</div></div>
+<div style="position:absolute;left:735px;top:80px;width:515px">{mock}</div>
+<div class=mut style="position:absolute;left:190px;bottom:50px;width:500px;font:400 20px/1.4 I">{sub}</div>'''
     return render(slug,name,body,1440,810)
 
 os.makedirs('/tmp/viko-imgs',exist_ok=True)

@@ -66,6 +66,34 @@ Don't make every cover the same. Rotate between:
 
 Use a different style from the last 3 covers in the log. Add the cover style as a seventh column when you append to topic-log.md. Covers still use Viko's colours and fonts, and must read clearly as a small card.
 
+### Cover craft (researched 2026-12-28; Elvis said covers were weak)
+
+Start from an idea, not a layout. A cover should add an opinion about the article, not repeat the title (Bloomberg Businessweek's approach, It's Nice That). Write three concept options in one line each, pick the one a stranger would understand in one second, then build it.
+
+**Concept formulas (pick one, and don't repeat the last 3 in the log):**
+1. One big object: one oversized thing that is the story (a giant funnel with one hole).
+2. Scale contrast: tiny cause, huge effect (a small megaphone, a huge crowd).
+3. Fusion: two objects merged into one (a magnifying glass whose lens is a speech bubble).
+4. Replacement: a familiar scene with one part swapped (a meeting table with comment bubbles in the chairs).
+5. Before/after split: the same object, broken on the left and fixed on the right.
+6. Annotated mock-up: one fictional post, ad, file or screen with a sticky note or callouts showing the problem (used 2026-12-28 B).
+7. Ignored vs alive: muted, faded items next to one bright item with a big number (used 2026-12-28 A).
+8. Data as hero: one oversized real number or chart line from our research.
+9. Typographic: one phrase huge, struck through or corrected.
+10. Odd one out: a grid of identical grey items and one in the accent colour.
+
+**Rules:**
+- One focal object. Two or three elements at most. Cut anything that doesn't serve the idea.
+- Real-looking objects beat abstract shapes: post cards, files, receipts, sticky notes, phones, charts. Add depth with a small rotation (1 to 5 degrees), soft shadow and overlap, so it doesn't look like a flat template.
+- Mock-ups use fictional names (r/yourbrand, Acme Strings, *.example domains) and a small "Illustration" label.
+- Headline 70 to 80px on the 1440x810 canvas, at most 9 words. Subtitle at most 10 words. Text under about 40px is decoration in small previews (html2img og:image guide).
+- Faces aren't needed; in business niches they don't reliably help (Search Engine Journal on YouTube data), and we never use photos of real people.
+- No single trick wins: in 10,280 YouTube thumbnails, faces, arrows and colours barely separated hits from normal videos (1of10). The concept and clarity do the work.
+
+**Safe zone (from our own CSS, checked 2026-12-28):** insight cards crop to 16:9 from the top, and related cards on mobile crop to 4:3, which removes about 180px from each side of a 1440x810 cover. Keep the VIKO mark, kicker, title and focal object between x=190 and x=1250. Social previews (1.91:1) show the full width, and X can overlay the bottom left, so keep the subtitle short.
+
+**Check before publishing:** make one preview image with the cover at 480px wide, its 4:3 centre crop (x 180 to 1260), and 240px wide. Read it. If the title is cut, or the idea isn't clear at 240px in about a second, redo it. Also compare it with the last 3 covers: neighbouring cards should not share a formula.
+
 ## Pick topics that rank and never repeat
 
 1. Read `content-system/topic-log.md` and list every file in `src/insights/posts/`. Never write a topic, angle or main keyword that is already covered or very close to one. Similar titles count as repeats.
