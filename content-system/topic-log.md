@@ -14,3 +14,5 @@ earlier | A | (older posts: agencies compared, ads setup, AI SEO/LLM indexing, a
 2026-12-25 | A | reddit-search-ads-what-we-know-about-the-test-and-how-to-prepare | FAQ answer | search ads placement | reddit search ads
 2026-12-25 | B | how-to-test-chatgpt-ads-in-2027-on-a-small-budget | how-to guide | AI chatbot advertising | chatgpt ads
 2026-12-27 | A | how-to-run-a-reddit-ama-for-your-brand-what-20-amas-from-2026-show | data/benchmarks | AMAs | reddit ama for brands
+2026-12-28 | A | should-your-brand-have-its-own-subreddit-an-honest-answer-for-2027 | opinion with evidence | starting a brand subreddit | brand subreddit | chart cover
+2026-12-28 | B | fender-and-agents-md-what-brands-should-tell-ai-shopping-agents | case breakdown | AI shopping agents and agents.md | agents.md | meme-style cover
