@@ -179,9 +179,18 @@ draft: false
 
 Article B uses the category "Marketing tips" or "Marketing news". Article A uses one of the other categories.
 
-## Images (3 per article, original only)
+## Images (up to 10 per article)
 
-Make one cover (1440x810) and two infographics (1600 wide, height fitted to content, no empty space or clipping). No stick figures, crude cartoons or meme templates, and never a dark/black block. Polished original joke graphics are welcome as described in "Memes and relatable humour", and cover styles rotate as described in "Thumbnails: rotate the style". Whatever the style, keep the house look on diagrams: light paper background, "VIKO." mark (top left on covers, bottom right on diagrams), an uppercase accent kicker, Young Serif titles with one accent word in the accent colour (Young Serif has no italic, so never fake one), Instrument Sans for labels and body text, thin dark-bordered cards with small radius, and, for mock-up covers, a small interface mock on the right (search bar, ad card, dashboard tiles, thread card) plus a one-line subtitle at the bottom. `content-system/image-example.py` holds the helpers and the approved example: install `@fontsource/young-serif` and `@fontsource/instrument-sans` in a temp folder and replace FONT_DIR_HERE with its node_modules/@fontsource path. Look at every PNG before publishing (Read it). Fix any overflow, clipping or empty space.
+Every article has the 3 original images below (cover and two infographics). On top of those, add up to 7 real images from sources wherever they help, so an article can carry up to 10 (Elvis, 2026-12-29):
+- **Screenshots of sources:** the Reddit thread, help page, announcement, ad library entry or search result the article is citing. Take them with Firecrawl (`firecrawl_scrape` with formats ["screenshot"], or `screenshotOptions` for a viewport) or with Playwright where the host loads. Crop to the part that matters and blur the usernames of private people (brand and staff accounts can stay).
+- **Images imported from sources:** brand and platform newsroom or press-kit images, product shots from official pages, official charts, Creative Commons or public-domain images (Wikimedia Commons), and screenshots that platforms publish in their own docs. Fetch them with `firecrawl_scrape` (formats ["file"] or the page's image URL), convert them to .webp, and save them in `src/media/uploads/<slug>/`.
+- **Never:** photos of real people (public figures included), paparazzi or news photos of people, or anything that imitates a brand's own post or account.
+- **Every sourced image** gets a figcaption with the source name, a link and the date (for example "Screenshot: r/Wealthsimple, November 30, 2026"), plus alt text that describes what it shows.
+- Spread the images through the article next to the paragraph they support, not in one block.
+
+### The 3 original images
+
+Make one cover (1440x810) and two infographics (1600 wide, height fitted to content, no empty space or clipping). For the original images: no stick figures, crude cartoons or meme templates, and never a dark/black block. Polished original joke graphics are welcome as described in "Memes and relatable humour", and cover styles rotate as described in "Thumbnails: rotate the style". Whatever the style, keep the house look on diagrams: light paper background, "VIKO." mark (top left on covers, bottom right on diagrams), an uppercase accent kicker, Young Serif titles with one accent word in the accent colour (Young Serif has no italic, so never fake one), Instrument Sans for labels and body text, thin dark-bordered cards with small radius, and, for mock-up covers, a small interface mock on the right (search bar, ad card, dashboard tiles, thread card) plus a one-line subtitle at the bottom. `content-system/image-example.py` holds the helpers and the approved example: install `@fontsource/young-serif` and `@fontsource/instrument-sans` in a temp folder and replace FONT_DIR_HERE with its node_modules/@fontsource path. Look at every PNG before publishing (Read it). Fix any overflow, clipping or empty space.
 
 ## Checks before publishing
 
