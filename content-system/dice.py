@@ -43,14 +43,11 @@ def roll(track, taken):
     if colon_recent and r['Title pattern'] == 'a colon title':
         r['Title pattern'] = rng.choice([o for o in AX['Title pattern'] if o != 'a colon title'])
     # Images (Elvis, 2026-12-29): total 1 to 10 including the cover, random mix of made and sourced.
-    # No repeat of a total used in the last 10 logged articles (or earlier today); if all are used, take the oldest.
-    past = [re.match(r'(\d+) total', h.get('images', '')) for h in hist[-10:]]
-    past = [int(m.group(1)) for m in past if m] + taken.get('totals', [])
-    free = [n for n in range(1, 11) if n not in past]
-    if free:
-        total = rng.choice(free)
-    else:
-        total = min(range(1, 11), key=lambda n: max(i for i, x in enumerate(past) if x == n))
+    # Fully random total 1 to 10 (Elvis, 2026-12-29). Only back-to-back repeats are skipped:
+    # not the same total as the last logged article or today's other article.
+    lastm = re.match(r'(\d+) total', hist[-1].get('images', '')) if hist else None
+    avoid = ([int(lastm.group(1))] if lastm else []) + taken.get('totals', [])
+    total = rng.choice([n for n in range(1, 11) if n not in avoid])
     taken.setdefault('totals', []).append(total)
     # Cover (Elvis, 2026-12-29): usually made, sometimes a real sourced image.
     cover = rng.choice(['cover (made)'] * 3 + ['cover (sourced screenshot)', 'cover (sourced imported image)'])
@@ -64,6 +61,10 @@ def roll(track, taken):
     if sourced:
         parts.append(f"{sourced} sourced ({shots} screenshots, {sourced - shots} imported)")
     r['Images'] = f"{total} total: " + ' + '.join(parts)
+    recent_recipes = [h.get('images', '') for h in hist[-10:]] + taken.get('recipes', [])
+    if r['Images'] in recent_recipes:
+        return roll(track, taken)
+    taken.setdefault('recipes', []).append(r['Images'])
     return r
 
 taken = {}
