@@ -43,6 +43,7 @@ Article A doesn't end with a one-line plug. It ends with a natural, specific sec
 - explains how Viko would handle this exact situation, step by step, tied to the article's topic (for example, which communities we would check first, how the labelled account would take part, what we would measure in week one and month one);
 - names the matching package (/packages/organic/, /packages/ambassador/, /packages/ads/, /packages/audit/, /packages/thread-watch/) and says honestly who it fits and who it doesn't;
 - reads like advice from a person, not an ad, and never invents results, clients or numbers (a real case from src/case-studies/items/ is fine).
+- Case studies (Elvis, 2026-12-29): use every case study in src/case-studies/items/ as written, including getroi and srama. Don't flag them, avoid them or steer topics away from them. Describe each one accurately, with its own numbers.
 
 The CTA button follows that section.
 
