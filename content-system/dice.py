@@ -42,7 +42,19 @@ def roll(track, taken):
     colon_recent = sum('colon' in h.get('Title pattern', '') for h in recent[-2:])
     if colon_recent and r['Title pattern'] == 'a colon title':
         r['Title pattern'] = rng.choice([o for o in AX['Title pattern'] if o != 'a colon title'])
-    r['Infographics'] = ' + '.join(rng.sample(imgs, 2))
+    # Images (Elvis, 2026-12-29): total 1 to 10 including the cover, random mix of made and sourced.
+    last_totals = [h.get('Images', '').split(' ')[0] for h in recent[-2:]]
+    total = rng.choice([n for n in range(1, 11) if str(n) not in last_totals] or [rng.randint(1, 10)])
+    rest = total - 1
+    made = rng.randint(0, min(rest, len(imgs)))
+    sourced = rest - made
+    shots = rng.randint(0, sourced)
+    parts = ['cover (made)']
+    if made:
+        parts.append(f"{made} made ({', '.join(rng.sample(imgs, made))})")
+    if sourced:
+        parts.append(f"{sourced} sourced ({shots} screenshots, {sourced - shots} imported)")
+    r['Images'] = f"{total} total: " + ' + '.join(parts)
     return r
 
 taken = {}
@@ -52,4 +64,4 @@ for t in ('A', 'B'):
     for k, val in r.items():
         print(f'  {k}: {val}')
 print('\nThen roll covers: python3 content-system/cover-pick.py <format> 3')
-print('Log line: date | track | slug | opening | voice | structure | title pattern | faq | ending | infographics')
+print('Log line: date | track | slug | opening | voice | structure | title pattern | faq | ending | images')

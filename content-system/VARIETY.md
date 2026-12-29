@@ -24,7 +24,7 @@ The house standards in PLAYBOOK.md still apply (facts verified, sources, YouTube
 
 **Section rhythm:** mix section lengths on purpose (one 60-word section next to a 400-word one). Mix forms inside the article: a paragraph run, then a table, then a 3-line list, then a quote, then a one-sentence section. Never give every section the same shape.
 
-**Inside-article images:** the two infographics must use two different styles from this list, and neither may copy the cover's frame: stat cards | timeline | annotated screenshot-style mock-up | comparison split | flowchart | ranked bar chart | quote card | checklist sheet | map or route | before/after | comic-style 3 panels with objects | table as a designed card | a joke graphic. Fonts and colour fields for infographics can rotate too (COVER-ENGINE.md, axes 5 and 7), as long as text stays readable.
+**Inside-article images:** the number and mix are rolled (1 to 10 in total, made and sourced). Made infographics in one article must each use a different style from this list, and neither may copy the cover's frame: stat cards | timeline | annotated screenshot-style mock-up | comparison split | flowchart | ranked bar chart | quote card | checklist sheet | map or route | before/after | comic-style 3 panels with objects | table as a designed card | a joke graphic. Fonts and colour fields for infographics can rotate too (COVER-ENGINE.md, axes 5 and 7), as long as text stays readable.
 
 **FAQ style:** classic Q then A | questions real people posted (quote the thread) | rapid-fire one-liners | "questions clients asked us this month" (only if real; otherwise skip this style)
 
