@@ -1,6 +1,16 @@
 # Viko daily publishing playbook
 
-Every day, two articles are published to vikoredditexperts.com:
+## The dice rule everything (Elvis, 2026-12-29)
+
+Elvis: "randomize everything everywhere", like a dice rolled daily on everything, so every article is fresh bread and never like another. Run `python3 content-system/dice.py` first, every run. It rolls:
+- **The day:** how many articles (1 to 3), which tracks (A Reddit / B general, kept about 1:1 over time) and the time of the next run.
+- **Each article:** format, length (800 to 3,000 words), number of sections and their rhythm, the kind of original research and practical extra, how many YouTube embeds, link cards, callouts, tables, quotes and lists (any can be 0), whether there is a "What to watch" part and how big, whether there is an FAQ and where it sits, how many sources, internal links, Reddit and LinkedIn links, heading style, meme or not, image count and mix, and on track A where the Viko section sits, its length and the number of CTA buttons. Plus the writing rolls (opening, voice, structure, title, FAQ style, ending).
+
+Wherever this playbook names a fixed number, a required element or a fixed position (two articles, 1,300 to 2,000 words, a YouTube embed, one link card, one callout, the FAQ at the end, the Viko section at the end, 4 sources, 3 internal links, 3 images), the dice result replaces it. Constants that never roll: facts verified against opened sources (at least 4 outbound sources), no invented stats or clients, quotes under 15 words, banned words and dashes, Article B has no Reddit pitch, Article A always has a Viko section and at least one CTA, topics never repeat, and the build, checks and publish steps.
+
+**Next run time:** the dice print a random time and cron line. At the end of each run, after publishing, update this scheduled task (update_trigger, trigger id trig_01W3kn1JdFezAitTV17cepjS) with that cron line. If topic-log.md already has entries dated today (Africa/Nairobi), today's articles are done: stop without publishing again.
+
+Usually two articles a day (the dice decide), published to vikoredditexperts.com:
 
 - **Article A (Reddit):** Reddit marketing, Reddit ads, Reddit and SEO/AI search, subreddit rules, community building, Reddit news.
 - **Article B (general marketing):** useful to any marketer, with no Reddit pitch. Examples: email, SEO, AI tools, LinkedIn, TikTok, YouTube, copywriting, pricing pages, analytics, branding, ad platform news, marketing industry news, campaign breakdowns, memes and culture, career advice for marketers, small-business marketing, Africa and Kenya marketing. Mention Reddit at most once, and only if it fits naturally.

@@ -65,12 +65,52 @@ def roll(track, taken):
     if r['Images'] in recent_recipes:
         return roll(track, taken)
     taken.setdefault('recipes', []).append(r['Images'])
+    # Everything else (Elvis, 2026-12-29): every element is rolled, nothing is fixed.
+    R = rng.randint
+    r['Length'] = f"about {R(16, 60) * 50} words"
+    r['Sections (h2)'] = R(3, 12)
+    r['Section rhythm'] = rng.choice(['mostly short sections', 'one very long section among short ones', 'even mid-length sections', 'long opening, quick-fire finish', 'quick-fire opening, one deep section', 'alternating long and short'])
+    r['Format'] = rng.choice(['how-to guide', 'data/benchmarks', 'news explainer', 'comparison', 'checklist/template', 'myth-busting', 'case breakdown', 'calendar/dates', 'glossary/definition', 'opinion with evidence', 'what changed this week', 'tool roundup', 'FAQ answer', 'mistakes list', 'interview-style Q&A', 'diary or log', 'teardown', 'prediction list'])
+    r['Original research'] = rng.choice(['search test (run real searches, log results)', 'count or audit (rules, posts, pages, ads)', 'timing study (when things appear or change)', 'price or cost check', 'side-by-side test of tools or formats', 'read-through of N threads or comments, coded by theme', 'official-page fact check of what others report', 'small survey of public data (ad libraries, changelogs)', 'a real Viko case study from src/case-studies/items/'])
+    r['Practical extra'] = rng.choice(['worked calculation', 'checklist', 'test to run tomorrow', 'comparison table', 'Kenya/Africa angle', 'template to copy', 'decision guide', 'script or swipe text', 'mini glossary', 'none beyond the research'])
+    r['YouTube embeds'] = R(0, 2)
+    r['Link cards'] = R(0, 3)
+    r['Callouts'] = R(0, 3)
+    r['Tables'] = R(0, 3)
+    r['Quotes from sources'] = R(0, 5)
+    r['Lists'] = rng.choice(['none', 'one short list', 'two or three lists', 'list-heavy'])
+    r['What to watch'] = rng.choice(['none', 'two lines', 'a short section', 'a long section', 'the whole article looks ahead', 'woven through the text'])
+    faq = rng.choice(['none'] * 2 + ['end', 'middle', 'right after the opening', 'split across the article'])
+    r['FAQ'] = 'none' if faq == 'none' else f"{R(2, 7)} questions, placed: {faq}"
+    r['Outbound sources'] = R(4, 14)
+    r['Internal links'] = R(1, 7)
+    r['Reddit links'] = R(0, 1) if track == 'B' else R(1, 6)
+    r['LinkedIn links'] = R(0, 2)
+    r['Meme or joke graphic'] = rng.choice(['yes', 'no', 'no'])
+    r['Headings style'] = rng.choice(['plain labels', 'questions', 'statements', 'numbers', 'quotes', 'a mix'])
+    if track == 'A':
+        r['Viko section'] = f"about {R(5, 14) * 25} words, placed: " + rng.choice(['end', 'end', 'middle', 'after the research', 'as a sidebar callout'])
+        r['CTA buttons'] = R(1, 2)
+    else:
+        r['CTA buttons'] = 0
     return r
 
+# Day-level rolls
+lt = os.path.join(HERE, 'topic-log.md')
+tracks = [l.split('|')[1].strip() for l in open(lt) if re.match(r'\d{4}-\d\d-\d\d \|', l)] if os.path.exists(lt) else []
+n = rng.choice([1, 2, 2, 2, 3, 3])
+seq = []
+for i in range(n):
+    last10 = tracks[-10:] + seq
+    a_, b_ = last10.count('A'), last10.count('B')
+    seq.append('A' if a_ < b_ else 'B' if b_ < a_ else rng.choice('AB'))
+h, m = rng.randint(5, 21), rng.randint(0, 59)
+print(f"Today: {n} article(s), tracks {' + '.join(seq)} (A = Reddit, B = general marketing; the split stays about 1:1 over time)")
+print(f"Next run time: {h:02d}:{m:02d} Africa/Nairobi -> set the scheduled task cron to: CRON_TZ=Africa/Nairobi {m} {h} * * *\n")
 taken = {}
-for t in ('A', 'B'):
+for i, t in enumerate(seq):
     r = roll(t, taken)
-    print(f'Article {t}:')
+    print(f'Article {i + 1} (track {t}):')
     for k, val in r.items():
         print(f'  {k}: {val}')
 print('\nThen roll covers: python3 content-system/cover-pick.py <format> 3')
