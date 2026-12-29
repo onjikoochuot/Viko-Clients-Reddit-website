@@ -16,3 +16,5 @@ earlier | A | (older posts: agencies compared, ads setup, AI SEO/LLM indexing, a
 2026-12-27 | A | how-to-run-a-reddit-ama-for-your-brand-what-20-amas-from-2026-show | data/benchmarks | AMAs | reddit ama for brands
 2026-12-28 | A | should-your-brand-have-its-own-subreddit-an-honest-answer-for-2027 | opinion with evidence | starting a brand subreddit | brand subreddit | mock-up cover (thread stack)
 2026-12-28 | B | fender-and-agents-md-what-brands-should-tell-ai-shopping-agents | case breakdown | AI shopping agents and agents.md | agents.md | mock-up cover (annotated file)
+2026-12-29 | A | reddit-giveaway-vs-ama-and-what-15-brand-posts-from-december-show | comparison | giveaways and contests | reddit giveaway | newspaper front page cover (taped collage)
+2026-12-29 | B | the-early-2027-ad-platform-deadlines-nobody-talks-about | calendar/dates | ad platform deadlines (Google, Meta, LinkedIn) | ad platform deadlines 2027 | calendar page with label cover
