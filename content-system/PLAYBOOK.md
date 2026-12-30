@@ -8,7 +8,7 @@ Elvis: "randomize everything everywhere", like a dice rolled daily on everything
 
 Wherever this playbook names a fixed number, a required element or a fixed position (two articles, 1,300 to 2,000 words, a YouTube embed, one link card, one callout, the FAQ at the end, the Viko section at the end, 4 sources, 3 internal links, 3 images), the dice result replaces it. Constants that never roll: facts verified against opened sources (at least 4 outbound sources), no invented stats or clients, quotes under 15 words, banned words and dashes, Article B has no Reddit pitch, Article A always has a Viko section and at least one CTA, topics never repeat, and the build, checks and publish steps.
 
-**Next run time:** the dice print a random time and cron line. At the end of each run, after publishing, update this scheduled task (update_trigger, trigger id trig_01W3kn1JdFezAitTV17cepjS) with that cron line. If topic-log.md already has entries dated today (Africa/Nairobi), today's articles are done: stop without publishing again.
+**Schedule (Elvis, 2026-12-30):** two articles a day, published by two separate runs at different times. Seven weekly scheduled tasks, one per weekday, each fire twice that day (Mon 10:37 and 16:37, Tue 09:12 and 15:12, Wed 08:48 and 14:48, Thu 11:21 and 16:21, Fri 10:54 and 15:54, Sat 12:06 and 16:06, Sun 09:43 and 14:43, Nairobi time). Each run publishes exactly one article: with 0 log entries today it writes the first, with 1 it writes the second on the other track, with 2 or more it stops. Runs follow the dice for Article 1 only, ignore the dice's article count and next run time, and never change any scheduled task (that needs Elvis's live approval).
 
 Usually two articles a day (the dice decide), published to vikoredditexperts.com:
 
