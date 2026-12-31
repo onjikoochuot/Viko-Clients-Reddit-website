@@ -1,5 +1,9 @@
 # Viko daily publishing playbook
 
+## Learn from every run (Elvis, 2026-12-31)
+
+Before anything else, read `content-system/LESSONS.md` in full and apply every "Next time" line. During the run, note each error or snag you hit (a failed fetch, a broken build, a refused push, a wrong fact caught in a check, a dice roll that conflicts) and how you fixed it. Before committing, append one line per lesson to LESSONS.md, and commit it with the article. If a lesson keeps coming back, build the fix into this playbook or a script and move it to "Fixed for good". The repo is `onjikoochuot/Viko-Clients-Reddit-website`: check `git remote -v` and correct it if it shows the old lowercase name.
+
 ## The dice rule everything (Elvis, 2026-12-29)
 
 Elvis: "randomize everything everywhere", like a dice rolled daily on everything, so every article is fresh bread and never like another. Run `python3 content-system/dice.py` first, every run. It rolls:
@@ -211,4 +215,4 @@ Make one cover (1440x810) and as many infographics as the dice roll (1600 wide, 
 
 ## Publish
 
-Commit to `main` with a message like "Daily articles YYYY-MM-DD: <slug A>, <slug B>", then push. GitHub Actions deploys the site. Check the deploy with `gh run list -L 1`, and fetch one live URL.
+Append this run's lessons to `content-system/LESSONS.md` first. Commit to `main` with a message like "Daily articles YYYY-MM-DD: <slug A>, <slug B>", then push. GitHub Actions deploys the site. Check the deploy with `gh run list -L 1`, and fetch one live URL.
