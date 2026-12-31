@@ -4,5 +4,8 @@ eleventyExcludeFromCollections: true
 ---
 User-agent: *
 Allow: /
+# Download copies of articles and the free PDF: the pages themselves should be in Google, not the files
+Disallow: /*.docx$
+Disallow: /media/downloads/
 
 Sitemap: {{ site.url }}/sitemap.xml
