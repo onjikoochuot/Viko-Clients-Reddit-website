@@ -9,7 +9,7 @@ eleventyExcludeFromCollections: true
   <url>
     <loc>{{ item.url | absolute(site.url) }}</loc>
     {%- if item.data.layout == "post.njk" %}
-    <lastmod>{{ item.date | isoDate }}</lastmod>
+    <lastmod>{{ (item.data.updated or item.date) | isoDate }}</lastmod>
     {%- endif %}
   </url>
 {%- endif %}

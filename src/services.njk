@@ -9,6 +9,7 @@ permalink: "/services/{{ s.id }}/"
 section: services
 eleventyComputed:
   title: "{{ s.title | safe }}"
+  seoTitle: "{{ s.seoTitle | safe }} | Viko"
   description: "{{ s.lead | safe }}"
 ---
         <section class="hero">
@@ -31,16 +32,54 @@ eleventyComputed:
                 <div class="service-image">
                     <picture>
                         {%- if s.image.avif %}<source srcset="{{ s.image.avif }}" type="image/avif">{% endif %}
-                        <img src="{{ s.image.src }}" width="{{ s.image.w }}" height="{{ s.image.h }}" alt="{{ s.title }}" loading="lazy" decoding="async">
+                        <img src="{{ s.image.src }}" width="{{ s.image.w }}" height="{{ s.image.h }}" alt="{{ s.image.alt or s.title }}" loading="lazy" decoding="async">
                     </picture>
                 </div>
-            </div>
-            <h2>Our other services</h2>
-            <ul>
-                {%- for o in services %}{% if o.id != s.id %}
-                <li><a href="/services/{{ o.id }}/">{{ o.title }}</a></li>{% endif %}
+                {%- for x in s.sections %}
+                <h2>{{ x.h }}</h2>
+                {%- for t in x.p %}
+                <p>{{ t }}</p>
                 {%- endfor %}
-            </ul>
+                {%- if x.link %}
+                <p><a href="{{ x.link[1] }}">{{ x.link[0] }}</a></p>
+                {%- endif %}
+                {%- if x.ol %}
+                <ol>{% for t in x.ol %}<li>{{ t }}</li>{% endfor %}</ol>
+                {%- endif %}
+                {%- if x.ul %}
+                <ul>{% for t in x.ul %}<li>{{ t }}</li>{% endfor %}</ul>
+                {%- endif %}
+                {%- endfor %}
+
+                <h2>Packages that include it</h2>
+                {%- for id in s.packages %}{% set p = packages | findBy("id", id) %}
+                <a class="pk-entry" href="/packages/{{ p.id }}/">
+                    <span class="pk-entry-tag">{{ p.chip }}</span>
+                    <span class="pk-entry-main"><strong>{{ p.title }}</strong> <span class="pk-entry-price">{{ p.price }} {{ p.period }}</span></span>
+                    <span class="pk-entry-text">{{ p.summary }}</span>
+                </a>
+                {%- endfor %}
+
+                <h2>Questions people ask</h2>
+                <div class="faq-grid">
+                    {%- for f in s.faq %}
+                    <details class="faq-item"><summary>{{ f[0] }}</summary><p>{{ f[1] }}</p></details>
+                    {%- endfor %}
+                </div>
+
+                <h2>Read more</h2>
+                <ul>
+                    {%- for slug in s.posts %}{% for post in collections.posts %}{% if post.url == "/insights/" + slug + "/" %}
+                    <li><a href="{{ post.url }}">{{ post.data.title }}</a></li>{% endif %}{% endfor %}{% endfor %}
+                </ul>
+
+                <h2>Our other services</h2>
+                <ul>
+                    {%- for o in services %}{% if o.id != s.id %}
+                    <li><a href="/services/{{ o.id }}/">{{ o.title }}</a></li>{% endif %}
+                    {%- endfor %}
+                </ul>
+            </div>
             <div class="post-footer">
                 <p>Not sure which service fits? We will tell you honestly.</p>
                 <a href="/#booking" class="btn btn-primary"><i class="far fa-calendar-check"></i> Book a strategy call</a>

@@ -102,3 +102,11 @@ Set `SKIP_LINK_PREVIEWS=1` to build without fetching link-card previews.
 ## When a page is deleted or renamed
 
 Add one line to `src/_data/moved.json` with the old address and the best page to send people to, so Google and old links do not hit a "Not found" page. If there is no page on the same subject, leave it out: a 404 is then the right answer and Google drops the address by itself.
+
+## New pages are announced to search engines automatically
+
+Every publish compares the new build with the live site (`lib/notify-search.mjs`). New and changed pages are sent to
+Bing and the other IndexNow engines, the article feed (`/feed.xml`) is pinged, and the sitemap is resubmitted to
+Google Search Console. For the Google part, the robot account in `deploy.yml` must be a **Full** user of the
+Search Console property and the Search Console API must be on in its Google Cloud project. Google decides itself
+what it indexes; no tool can force it.

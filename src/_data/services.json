@@ -2,116 +2,376 @@
   {
     "id": "reddit",
     "title": "Reddit growth",
-    "lead": "Build lasting Reddit authority with community-first posts and comments that follow each subreddit’s rules, and measurable engagement.",
-    "heading": "Reddit growth that earns attention and trust",
-    "description": "We scale your visibility the right way: by creating posts and comments that deliver real value, gain karma, and build credibility inside relevant subreddits.",
+    "seoTitle": "Reddit growth service: posts, comments and your own subreddit",
+    "lead": "Useful posts and comments, written by hand to each subreddit’s rules, so your brand is known in the communities where your buyers ask for advice.",
+    "heading": "Growth that comes from being useful",
+    "description": "Reddit punishes the thing marketers are trained to do: show up, announce, move on. Brands that are welcomed there listen first, answer questions well, and only then talk about themselves. We do that work for you every week, and you see every link.",
     "meta": [
-      "Rule-following, manual posting",
-      "Organic community growth",
-      "Real post performance"
+      "Written and posted by a person",
+      "Each subreddit’s rules followed",
+      "Weekly report"
     ],
     "items": [
-      "Targeted subreddit research and content mapping",
-      "High-value engagement from trusted accounts",
-      "Monthly reporting with community performance metrics"
+      "Subreddit research: where your buyers ask, and what each community allows",
+      "5 posts and 12 comments a week in the communities that fit",
+      "Your own subreddit, built and moderated"
     ],
     "image": {
-      "src": "/media/case-studies/case-study-1.webp",
-      "avif": "/media/case-studies/case-study-1.avif",
-      "w": 936,
-      "h": 408
-    }
+      "src": "/media/uploads/build-reddit-authority-without-direct-promotion/reddit-authority-ladder.webp",
+      "avif": null,
+      "w": 1600,
+      "h": 980,
+      "alt": "The five steps a brand climbs to earn authority on Reddit"
+    },
+    "sections": [
+      {
+        "h": "How we work, step by step",
+        "ol": [
+          "We read before we write. We list the subreddits your buyers use, their rules on brands, and the questions that keep coming back.",
+          "We answer. Comments go into new and busy threads where we can add something nobody has said yet. No links unless someone asks or the rules allow it.",
+          "We post. Each post answers a question your buyers have, in the format that community already likes.",
+          "We build your home. Your own subreddit gets a name, description, rules, branding, flairs, a welcome post, an FAQ and regular content, and we moderate it.",
+          "We report. Every week you see views, upvotes, comments, sentiment and estimated reach."
+        ]
+      },
+      {
+        "h": "What makes it different from “Reddit seeding”",
+        "p": [
+          "We don’t use bots, automation or bought votes. Reddit says it now revokes close to 2 million inauthentic votes a day, and an account that breaks the rules can take your web address down with it.",
+          "Moderators always have the final say, so nobody can promise that every post stays up. We can promise that each one is written for that community and follows its written rules."
+        ]
+      },
+      {
+        "h": "Is it right for you?",
+        "p": [
+          "It fits when people already ask for advice in your category: software, finance, health and wellness, travel and services are good examples. It does not fit when you need leads this week. In that case start with Reddit Ads and add growth later.",
+          "Expect organic work to build over 4 to 8 weeks. Threads that rank on Google can keep sending visitors for months after that."
+        ]
+      }
+    ],
+    "packages": [
+      "organic",
+      "ambassador"
+    ],
+    "posts": [
+      "build-reddit-authority-without-direct-promotion",
+      "reddit-karma-why-authority-matters",
+      "should-your-brand-have-its-own-subreddit-an-honest-answer-for-2027"
+    ],
+    "faq": [
+      [
+        "Whose account do you post from?",
+        "That depends on the package. The Ambassador Program runs your official, labelled brand account. We agree the setup with you before anything goes live."
+      ],
+      [
+        "Do I approve posts first?",
+        "In the Ambassador Program, drafts are shared with you before posting."
+      ],
+      [
+        "What happens if a post is removed?",
+        "We read the reason, ask the moderators when it helps, and change our approach. We never repost the same thing to get around a removal."
+      ]
+    ]
   },
   {
     "id": "ai-seo",
     "title": "AI & LLM SEO",
-    "lead": "Build Reddit content that works for people and AI search engines alike, increasing discoverability across ChatGPT, Google, and LLM platforms.",
-    "heading": "AI-optimized Reddit content for next-gen search",
-    "description": "We structure posts and comments so AI systems can understand your brand narrative, making your content more likely to be surfaced in LLM answers and search snippets.",
+    "seoTitle": "AI SEO for Reddit: get cited by Google AI and Perplexity",
+    "lead": "AI tools quote Reddit when buyers ask what to choose. We find the threads that shape those answers and add clear, honest answers worth quoting.",
+    "heading": "Be part of the answer AI gives",
+    "description": "Ask Google, Perplexity or ChatGPT which product to pick and the reply often leans on a Reddit thread. Peec AI looked at 30 million cited sources and found Reddit was the most-cited domain across the main AI tools. If your brand is missing from those threads, it is easily missing from the answer.",
     "meta": [
-      "LLM-ready content",
-      "AI search visibility",
-      "Structured engagement"
+      "Google, ChatGPT and Perplexity",
+      "Threads that already rank",
+      "No promised rankings"
     ],
     "items": [
-      "Content designed for AI indexing",
-      "Keyword and intent alignment for Reddit",
-      "Optimization for both community and search"
+      "A list of the threads AI tools use in your category",
+      "Answers written so they are easy to quote",
+      "Topics matched to what your buyers search for"
     ],
     "image": {
-      "src": "/media/case-studies/case-study-9-section-2.webp",
+      "src": "/media/uploads/ai-seo-for-reddit-llm-indexing/how-reddit-thread-becomes-ai-answer.webp",
       "avif": null,
       "w": 1600,
-      "h": 900
-    }
+      "h": 540,
+      "alt": "How a buyer’s question leads an AI tool to a Reddit thread and into its answer"
+    },
+    "sections": [
+      {
+        "h": "What we do",
+        "ol": [
+          "Write down the questions your buyers ask, in their words.",
+          "Check which Reddit threads rank on Google for those questions, and whether ChatGPT and Perplexity cite them.",
+          "Pick the threads that are still open, already rank on Google, and have room for a better answer.",
+          "Add that answer only where it truly helps the person who asked.",
+          "Create new posts for good questions that have no strong thread yet, in the right subreddit or in your own.",
+          "Send a weekly report on views, comments, sentiment and estimated reach."
+        ]
+      },
+      {
+        "h": "What gets quoted",
+        "p": [
+          "AI tools rarely pick the most promotional thread. They pick the one that answers most clearly. So we put the answer in the first line, use real numbers, prices and limits, and say who the product is not for.",
+          "Comments count as much as posts. The useful answer is often a reply halfway down the page."
+        ]
+      },
+      {
+        "h": "What we will not promise",
+        "p": [
+          "Each AI tool treats Reddit differently, and it changes every few months. Google’s AI answers and Perplexity use Reddit heavily. ChatGPT’s links to Reddit have dropped sharply more than once, most recently in August 2026.",
+          "That is why we plan for Google and Perplexity first and treat ChatGPT as a bonus. Nobody can guarantee a place in an AI answer, and you should be careful with anyone who does."
+        ]
+      }
+    ],
+    "packages": [
+      "audit",
+      "organic"
+    ],
+    "posts": [
+      "ai-seo-for-reddit-llm-indexing",
+      "what-publishers-selling-ai-visibility-means-for-your-marketing-budget",
+      "fender-and-agents-md-what-brands-should-tell-ai-shopping-agents"
+    ],
+    "faq": [
+      [
+        "How do I know if AI tools mention my brand today?",
+        "Ask them five questions your buyers would ask, without naming your brand, and write down the answers. Our audit does this for your whole category and shows the threads behind each answer."
+      ],
+      [
+        "How long does it take?",
+        "Organic work on Reddit builds over 4 to 8 weeks. AI tools choose their own sources, so nobody can give you an honest date for an AI answer."
+      ],
+      [
+        "Does this replace normal SEO?",
+        "No. AI tools also read your website, reviews and news. Reddit is one strong source among several."
+      ]
+    ]
   },
   {
     "id": "analytics",
     "title": "Analytics & insights",
-    "lead": "Measure what matters with campaign tracking, sentiment analysis, and performance insights that keep your Reddit strategy data-driven.",
-    "heading": "Analytics that turn Reddit activity into real business intelligence",
-    "description": "We track engagement, sentiment, and conversion signals so you can make smarter decisions and improve community returns over time.",
+    "seoTitle": "Reddit analytics and reporting: clicks, leads and sentiment",
+    "lead": "Plain weekly reports that show what we did on Reddit, what it brought you and what we will change next.",
+    "heading": "Reports in plain language",
+    "description": "Reddit is hard to measure with a normal dashboard. People read a thread, remember the name and visit days later. So we report what can be counted, say clearly what cannot.",
     "meta": [
-      "Sentiment tracking",
-      "Trend forecasting",
-      "ROI reporting"
+      "Weekly report",
+      "Ads and organic",
+      "Plain language"
     ],
     "items": [
-      "Weekly performance dashboards",
-      "Engagement and conversion analysis",
-      "Strategy adjustments based on real data"
+      "Clicks, cost and leads for ads",
+      "Views, upvotes, comments and sentiment for organic work",
+      "What we will change next week, and why"
     ],
     "image": {
-      "src": "/media/case-studies/case-study-8-section-1.jpg",
+      "src": "/media/case-studies/case-study-8-section-1.webp",
       "avif": null,
       "w": 1291,
-      "h": 539
-    }
+      "h": 539,
+      "alt": "Reddit Ads dashboard for Buyers Agency Australia with impressions, clicks, click-through rate and cost per click"
+    },
+    "sections": [
+      {
+        "h": "What we measure",
+        "ul": [
+          "Reddit Ads: impressions, clicks, click-through rate, cost per click, leads and conversions, in a dashboard you can open at any time.",
+          "Posts and comments: views, upvotes, comments and estimated reach.",
+          "Sentiment: whether people speak well, neutrally or badly about you, with examples.",
+          "Search: which Reddit threads show on Google for your brand and your main buying questions."
+        ]
+      },
+      {
+        "h": "A real example",
+        "p": [
+          "For Buyers Agency Australia we managed a Reddit Ads campaign for about four weeks. It reached 224,318 impressions and brought 4,924 clicks, a click-through rate of 2.195% at A$0.27 a click, for A$1,323.49 in ad spend. Those figures come straight from the Reddit Ads dashboard, which you can see in the case study."
+        ],
+        "link": [
+          "Read the case study",
+          "/case-studies/buyers-agency-australia/"
+        ]
+      },
+      {
+        "h": "What Reddit data cannot tell you",
+        "p": [
+          "Many people never click. They read, then search for your brand later. That visit shows up as Google or direct traffic. We suggest two simple checks: add “How did you hear about us?” to your form, and watch how many people search your brand name.",
+          "We mark estimated reach as an estimate."
+        ]
+      }
+    ],
+    "packages": [
+      "ads",
+      "audit",
+      "thread-watch"
+    ],
+    "posts": [
+      "how-much-do-reddit-ads-cost-in-2027-cpc-cpm-and-real-budgets",
+      "reddit-ads-manager-how-to-set-up-and-launch-your-first-ad",
+      "reddit-content-funnels-qualified-leads"
+    ],
+    "faq": [
+      [
+        "Can I buy reporting on its own?",
+        "Reporting is part of every package. If you only want to know what people say about you, Thread Watch is the closest fit. For a one-time picture, order the audit."
+      ],
+      [
+        "How often do I get a report?",
+        "Every week for ads and organic growth, and a monthly summary for the Ambassador Program and Thread Watch."
+      ],
+      [
+        "Is my ad budget part of the fee?",
+        "No. Package fees cover our work. You pay your ad spend directly to Reddit, so you always see where it goes."
+      ]
+    ]
   },
   {
     "id": "reputation",
     "title": "Reputation management",
-    "lead": "Protect your brand on Reddit with fast response plans, reputation repair, and community trust-building measures.",
-    "heading": "Reputation management for the Reddit era",
-    "description": "We handle difficult conversations thoughtfully, reduce negative visibility, and restore trust with transparent, community-friendly outreach.",
+    "seoTitle": "Reddit reputation management: find, answer and recover",
+    "lead": "A Reddit thread can rank for your brand name for years. We find what is being said, help you answer it openly and fix what caused it.",
+    "heading": "Answer well, in the open",
+    "description": "When buyers check a company, they search its name with the word “reddit”. An old complaint with no reply can be the first thing they read, and AI tools may repeat it. A calm, honest answer in the same thread changes what the next reader sees.",
     "meta": [
-      "Crisis response",
-      "Brand recovery",
-      "Trust building"
+      "Weekly monitoring",
+      "Alerts within one working day",
+      "Replies under your own name"
     ],
     "items": [
-      "Reputation audit and risk assessment",
-      "Response scripting and community support",
-      "Monitoring for emerging issues"
+      "A check of what Google and AI tools show for your name today",
+      "Reply drafts for the threads worth answering",
+      "A fast response plan for when a thread turns against you"
     ],
     "image": {
-      "src": "/media/case-studies/case-study-3-section-2.webp",
-      "avif": "/media/case-studies/case-study-3-section-2.avif",
-      "w": 714,
-      "h": 1122
-    }
+      "src": "/media/uploads/reddit-reputation-management-crisis-prevention/reddit-negative-thread-decision-tree.webp",
+      "avif": null,
+      "w": 1600,
+      "h": 720,
+      "alt": "Decision tree: how to respond to a negative Reddit thread depending on whether the complaint is true"
+    },
+    "sections": [
+      {
+        "h": "How we handle a negative thread",
+        "ol": [
+          "Read all of it, and separate the real complaint from the pile-on.",
+          "Check what happened on your side. Is the complaint true?",
+          "If it is true: say so, explain the fix and give a date. If it is wrong: correct it once, politely, with proof.",
+          "Reply from your labelled account, signed by a real person.",
+          "Come back with the result: the refund, the repair or the changed policy.",
+          "Keep watching what Google and AI tools show for your name."
+        ]
+      },
+      {
+        "h": "What we don’t do",
+        "p": [
+          "We don’t bury threads with fake accounts, buy votes or report honest criticism to make it disappear. It breaks Reddit’s rules, it often becomes the next bad thread, and in the US fake reviews can lead to fines.",
+          "We also can’t delete a thread that follows the rules. If a post contains private data, threats or clearly false claims, we show you the right way to report it to moderators or to Reddit."
+        ]
+      },
+      {
+        "h": "Prevention costs less than repair",
+        "p": [
+          "Most problems start small: one frustrated customer and a few replies. Thread Watch looks for your brand, product and competitor names every week and alerts you within one working day when something is urgent or negative."
+        ]
+      }
+    ],
+    "packages": [
+      "thread-watch",
+      "ambassador",
+      "audit"
+    ],
+    "posts": [
+      "reddit-reputation-management-crisis-prevention",
+      "online-reputation-management-what-it-is-and-how-it-works",
+      "who-should-own-reddit-marketing-in-your-company"
+    ],
+    "faq": [
+      [
+        "Can you remove a bad Reddit post about us?",
+        "Only if it breaks a rule, and moderators or Reddit decide that, not us. In most cases a good public answer does more than a removal."
+      ],
+      [
+        "A thread is blowing up right now. What should I do?",
+        "Don’t argue and don’t delete anything. Read the whole thread, check the facts, and post one honest reply from an official account. Then book a call with us."
+      ],
+      [
+        "Should our staff reply too?",
+        "Yes, if they say who they work for. Staff who defend the company without saying so usually make things worse."
+      ]
+    ]
   },
   {
     "id": "content",
     "title": "Content strategy",
-    "lead": "Create Reddit-first content that resonates with communities and builds a consistent pipeline of engagement.",
-    "heading": "Content strategy that converts Reddit activity into qualified leads",
-    "description": "Our content plans are designed to keep your brand visible, helpful, and aligned with the natural flow of each subreddit.",
+    "seoTitle": "Reddit content strategy: what to post, where and when",
+    "lead": "A clear plan of what to say, in which subreddit and why, built from questions your buyers already ask on Reddit.",
+    "heading": "Start from real questions",
+    "description": "Most brand content fails on Reddit because it was written for somewhere else. We start with threads, not with your blog: what people ask, how they say it and which answers they thank. Then we plan content that fits.",
     "meta": [
-      "Community-first content",
-      "Lead-focused stories",
-      "Long-term visibility"
+      "Built from real threads",
+      "Matched to each subreddit’s rules",
+      "90-day view"
     ],
     "items": [
-      "Content calendars for Reddit communities",
-      "Message frameworks for subtle brand positioning",
-      "Ongoing content performance reviews"
+      "10 subreddits worth your time, with their rules on brands",
+      "A list of buyer questions to answer",
+      "A 90-day plan with the first actions"
     ],
     "image": {
-      "src": "/media/case-studies/case-study-3-section-2.webp",
-      "avif": "/media/case-studies/case-study-3-section-2.avif",
-      "w": 714,
-      "h": 1122
-    }
+      "src": "/media/uploads/reddit-content-funnels-qualified-leads/reddit-funnel-stages.webp",
+      "avif": null,
+      "w": 1600,
+      "h": 860,
+      "alt": "The four stages of a Reddit funnel: what to do and what to measure at each stage"
+    },
+    "sections": [
+      {
+        "h": "What the plan covers",
+        "ul": [
+          "Who you want to reach, and the words they use for their problem.",
+          "Which communities allow brands, which allow comments only, and which to leave alone.",
+          "Topics for each stage: being found, being trusted, being easy to check and being easy to buy.",
+          "What people already say about you and your competitors, with examples.",
+          "Which threads rank on Google for your main buying questions.",
+          "The first actions to take, in order, over 90 days."
+        ]
+      },
+      {
+        "h": "From a post to an enquiry",
+        "p": [
+          "Nobody on Reddit wants to be pushed to “buy now”. The path is slower and it works better: a useful post, honest replies underneath, a profile that explains who you are, and a page on your site that matches the conversation. If the thread was about price, that page should show prices.",
+          "Say who you are in every reply that touches your product. It costs nothing, and it makes the rest of the reply believable."
+        ]
+      },
+      {
+        "h": "You can run it yourself",
+        "p": [
+          "The plan is written so that your own team can use it. If you would rather hand it over, the Organic Growth Engine covers the writing, posting and replies: 5 posts and 12 comments a week, plus your own subreddit."
+        ]
+      }
+    ],
+    "packages": [
+      "audit",
+      "organic"
+    ],
+    "posts": [
+      "reddit-content-funnels-qualified-leads",
+      "reddit-self-promotion-rules-in-2026-what-25-subreddits-actually-allow",
+      "the-2027-reddit-marketing-calendar-dates-to-plan-around"
+    ],
+    "faq": [
+      [
+        "Can we reuse our blog posts?",
+        "As raw material, yes. Copying them into Reddit rarely works. We take one useful point and write it for the community."
+      ],
+      [
+        "Is it fine to use AI to write Reddit posts?",
+        "We write by hand. Redditors spot generic AI text quickly, and a post that sounds like nobody gets treated like an advert."
+      ],
+      [
+        "How is this different from the audit?",
+        "The strategy is part of the audit: you get the research, the 10 subreddits and the 90-day plan together. It costs $450 once, and the fee comes off your first invoice if you start a package within 30 days."
+      ]
+    ]
   }
 ]

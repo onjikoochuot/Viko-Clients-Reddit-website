@@ -19,6 +19,8 @@ concurrency:
 jobs:
   build:
     runs-on: ubuntu-latest
+    outputs:
+      pages: ${{ steps.changed.outputs.pages }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -37,6 +39,10 @@ jobs:
       - run: npm run build
         env:
           PATH_PREFIX: ${{ steps.pages.outputs.base_path }}/
+      # Which pages are new or changed compared with the live site?
+      - id: changed
+        continue-on-error: true
+        run: node lib/notify-search.mjs diff
       - uses: actions/upload-pages-artifact@v3
         with:
           path: _site
@@ -50,3 +56,33 @@ jobs:
     steps:
       - id: deployment
         uses: actions/deploy-pages@v4
+
+  # Tells Bing, the other IndexNow engines and Google about those pages.
+  # A problem here never stops or undoes a publish.
+  announce:
+    needs: [build, deploy]
+    if: needs.build.outputs.pages != '' && needs.build.outputs.pages != '[]'
+    runs-on: ubuntu-latest
+    continue-on-error: true
+    permissions:
+      contents: read
+      id-token: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Sign in to Google (keyless, same robot account as analytics)
+        id: auth
+        continue-on-error: true
+        uses: google-github-actions/auth@v2
+        with:
+          workload_identity_provider: ${{ secrets.GCP_WIF_PROVIDER || 'projects/521520131302/locations/global/workloadIdentityPools/github/providers/github' }}
+          service_account: ${{ secrets.GCP_SERVICE_ACCOUNT || 'viko-dashboard@circular-acumen-515514-c3.iam.gserviceaccount.com' }}
+          token_format: access_token
+          access_token_scopes: https://www.googleapis.com/auth/webmasters
+      - name: Tell the search engines
+        env:
+          PAGES: ${{ needs.build.outputs.pages }}
+          GSC_TOKEN: ${{ steps.auth.outputs.access_token }}
+        run: node lib/notify-search.mjs send
