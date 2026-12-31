@@ -8,7 +8,9 @@ eleventyExcludeFromCollections: true
 {%- if item.url and item.url != "/admin/" and not item.data.noindex and not item.data.legacyRedirect %}
   <url>
     <loc>{{ item.url | absolute(site.url) }}</loc>
-    <lastmod>{{ (item.date if item.data.layout == "post.njk" else build.date) | isoDate }}</lastmod>
+    {%- if item.data.layout == "post.njk" %}
+    <lastmod>{{ item.date | isoDate }}</lastmod>
+    {%- endif %}
   </url>
 {%- endif %}
 {%- endfor %}

@@ -21,8 +21,8 @@ legacyPages:
 <head>
 <meta charset="UTF-8">
 <title>Redirecting… — {{ site.name }}</title>
-<meta name="robots" content="noindex">
-<link rel="canonical" href="{{ lp.to | absolute(site.url) }}">
+{% if lp.file == "thankyou.html" %}<meta name="robots" content="noindex">
+{% endif %}<link rel="canonical" href="{{ lp.to | absolute(site.url) }}">
 <script>
 (function () {
     var map = {

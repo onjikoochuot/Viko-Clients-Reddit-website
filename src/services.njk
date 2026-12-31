@@ -4,11 +4,12 @@ pagination:
   data: services
   size: 1
   alias: s
+  addAllPagesToCollections: true
 permalink: "/services/{{ s.id }}/"
 section: services
 eleventyComputed:
-  title: "{{ s.title }}"
-  description: "{{ s.lead }}"
+  title: "{{ s.title | safe }}"
+  description: "{{ s.lead | safe }}"
 ---
         <section class="hero">
             <div class="container">
@@ -34,6 +35,12 @@ eleventyComputed:
                     </picture>
                 </div>
             </div>
+            <h2>Our other services</h2>
+            <ul>
+                {%- for o in services %}{% if o.id != s.id %}
+                <li><a href="/services/{{ o.id }}/">{{ o.title }}</a></li>{% endif %}
+                {%- endfor %}
+            </ul>
             <div class="post-footer">
                 <p>Not sure which service fits? We will tell you honestly.</p>
                 <a href="/#booking" class="btn btn-primary"><i class="far fa-calendar-check"></i> Book a strategy call</a>

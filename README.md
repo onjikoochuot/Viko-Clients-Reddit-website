@@ -98,3 +98,7 @@ npm run build  # output in _site/
 Built with [Eleventy](https://www.11ty.dev/). Viko Studio uses [Tiptap](https://tiptap.dev/), [mammoth.js](https://github.com/mwilliamson/mammoth.js), [PDF.js](https://mozilla.github.io/pdf.js/) and [Cropper.js](https://github.com/fengyuan-chen/cropperjs).
 
 Set `SKIP_LINK_PREVIEWS=1` to build without fetching link-card previews.
+
+## When a page is deleted or renamed
+
+Add one line to `src/_data/moved.json` with the old address and the best page to send people to, so Google and old links do not hit a "Not found" page. If there is no page on the same subject, leave it out: a 404 is then the right answer and Google drops the address by itself.

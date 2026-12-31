@@ -8,9 +8,9 @@ pagination:
 permalink: "/packages/{{ p.id }}/"
 section: services
 eleventyComputed:
-  title: "{{ p.title }}"
-  seoTitle: "{{ p.title }} — {{ p.price }} {{ p.period }} — Viko"
-  description: "{{ p.summary }}"
+  title: "{{ p.title | safe }}"
+  seoTitle: "{{ p.title | safe }} — {{ p.price | safe }} {{ p.period | safe }} — Viko"
+  description: "{{ p.summary | safe }}"
 ---
         <section class="hero">
             <div class="container">

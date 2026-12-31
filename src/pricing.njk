@@ -69,6 +69,15 @@ description: "Clear prices for Reddit marketing: a $450 visibility audit, manage
             </div>
         </section>
 
+        <section class="container" aria-labelledby="svc-title">
+            <h2 id="svc-title" class="sec-title">What our services cover</h2>
+            <ul>
+                {%- for s in services %}
+                <li><a href="/services/{{ s.id }}/">{{ s.title }}</a>: {{ s.lead }}</li>
+                {%- endfor %}
+            </ul>
+        </section>
+
         <section class="container faq2" aria-labelledby="pfaq-title">
             <h2 id="pfaq-title" class="sec-title">Billing questions</h2>
             <div class="faq-grid">

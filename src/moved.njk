@@ -1,0 +1,19 @@
+---
+pagination:
+  data: moved
+  size: 1
+  alias: mv
+permalink: "{{ mv.from }}index.html"
+legacyRedirect: true
+eleventyExcludeFromCollections: true
+---
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>This page has moved: {{ site.name }}</title>
+<meta http-equiv="refresh" content="0; url={{ mv.to | absolute(site.url) }}">
+<link rel="canonical" href="{{ mv.to | absolute(site.url) }}">
+</head>
+<body><p><a href="{{ mv.to }}">Continue to the new page</a></p></body>
+</html>

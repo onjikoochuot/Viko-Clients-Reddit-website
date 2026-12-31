@@ -30,6 +30,14 @@ export default function (eleventyConfig) {
   };
   eleventyConfig.setLibrary("md", md);
 
+  // Links to our own pages always end with "/", the real address. Without it every click and every
+  // Google visit goes through a redirect first ("Page with redirect" in Search Console).
+  eleventyConfig.addTransform("own-links", function (content) {
+    if (!String(this.page.outputPath || "").endsWith(".html")) return content;
+    return content.replace(/(<a\b[^>]*?\shref=")((?:https:\/\/vikoredditexperts\.com)?\/(?!\/)[^"?#]*)([^"]*")/g,
+      (all, a, path, end) => (/\/$|\.[a-z0-9]{2,5}$/i.test(path) ? all : a + path + "/" + end));
+  });
+
   // Collections
   eleventyConfig.addCollection("posts", (api) =>
     api.getFilteredByGlob("src/insights/posts/*.md")
