@@ -20,3 +20,4 @@ earlier | A | (older posts: agencies compared, ads setup, AI SEO/LLM indexing, a
 2026-12-29 | B | the-early-2027-ad-platform-deadlines-nobody-talks-about | calendar/dates | ad platform deadlines (Google, Meta, LinkedIn) | ad platform deadlines 2027 | calendar page with label cover
 2026-12-30 | B | finally-something-without-ai-the-coca-cola-holiday-ad-u-turn-in-3-acts | opinion with evidence | AI-made ads and backlash (Coca-Cola case) | ai generated ads backlash | sourced cover (AI ad frame + report card)
 2026-12-30 | B | what-publishers-selling-ai-visibility-means-for-your-marketing-budget | what changed this week | paid AI visibility and Google spam policy | buy ai visibility | mall floor plan joke cover
+2026-12-31 | A | reddit-for-you-feed-teardown-how-posts-get-seen-now-that-r-all-is-gone | teardown | feeds and discovery (For You, r/all removal) | reddit for you feed | sourced cover (Reddit For You phone + paper label)
