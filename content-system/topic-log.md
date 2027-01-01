@@ -23,3 +23,4 @@ earlier | A | (older posts: agencies compared, ads setup, AI SEO/LLM indexing, a
 2026-12-31 | A | reddit-for-you-feed-teardown-how-posts-get-seen-now-that-r-all-is-gone | teardown | feeds and discovery (For You, r/all removal) | reddit for you feed | sourced cover (Reddit For You phone + paper label)
 2026-12-31 | B | the-best-time-to-post-on-instagram-problem-nobody-talks-about | myth-busting | posting times and scheduling | best time to post on instagram | price tag cover (marked-down times)
 2027-01-01 | A | why-new-reddit-brand-accounts-get-banned-in-week-one | calendar/dates | new brand accounts and early bans | new reddit brand account banned | data-as-hero receipt cover (3 of 12)
+2027-01-01 | B | which-privacy-laws-start-january-1-2027-and-what-changes-for-your-ads | news explainer | US state privacy laws and browser opt-out signals (Jan 1, 2027) | new privacy laws january 2027 | before/after umbrella cover (browser says no)
