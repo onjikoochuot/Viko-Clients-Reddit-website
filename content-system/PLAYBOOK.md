@@ -19,6 +19,14 @@ Usually two articles a day (the dice decide), published to vikoredditexperts.com
 - **Article A (Reddit):** Reddit marketing, Reddit ads, Reddit and SEO/AI search, subreddit rules, community building, Reddit news.
 - **Article B (general marketing):** useful to any marketer, with no Reddit pitch. Examples: email, SEO, AI tools, LinkedIn, TikTok, YouTube, copywriting, pricing pages, analytics, branding, ad platform news, marketing industry news, campaign breakdowns, memes and culture, career advice for marketers, small-business marketing, Africa and Kenya marketing. Mention Reddit at most once, and only if it fits naturally.
 
+## Firecrawl budget (Elvis, 2027-01-01)
+
+Firecrawl runs on a free daily allowance shared by every run that day (A, B and C), so spend it only where nothing free can do the job. Quality rules don't change: every fact is still verified on a page you opened.
+- **Use Firecrawl for:** the Reddit part of the trend scan and the Reddit original research (`scrapecreators` reddit/subreddit-posts, reddit/search-posts, post comments). Keep it lean: at most 4 subreddit pulls and 3 searches per run, `trim: true`, and `limit` no higher than you need. Its free tools (alexandria_library_search, firecrawl_find_tools, firecrawl_gov_search) can be used freely.
+- **Use the free tools for everything else:** WebSearch for news and search-demand checks, the web-fetch agent for reading pages, `curl "https://www.youtube.com/oembed?url=<video URL>&format=json"` to confirm a YouTube video's title and channel, and Playwright from the shell for screenshots of pages the shell can reach.
+- **Fall back to Firecrawl scrape or screenshot only** when the web-fetch agent is refused for a page the article really needs (one try per page).
+- **If Firecrawl says "Insufficient credits":** don't retry. Finish the run with the free tools. Do the Reddit scan through WebSearch (`site:reddit.com` plus the subreddit or topic), link only thread URLs that search returned, and note the gap in the scan file and LESSONS.md. This is not a reason to notify Elvis; the allowance refills daily.
+
 ## Daily trend scan (do this first, every run)
 
 Every article is fresh bread: baked from what is happening today, never from a fixed list, and never like any earlier article. Spend the first part of every run on this scan, and save it as `content-system/scans/YYYY-MM-DD.md` with 15 to 30 candidate stories (headline, source link, date, region, why it is hot).
