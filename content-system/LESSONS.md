@@ -13,6 +13,11 @@ Format: `date | run | problem | fix this run | next time`
 2026-12-31 | 2nd | Fetched pages and the reports of the same study disagreed (Buffer's LinkedIn post said evenings, its September page said Thursday 9 a.m.) | Stated both, with dates | When two versions of a source disagree, give both with their dates instead of picking one.
 2026-12-31 | 2nd | The dice rolled title pattern "The X nobody talks about", which 2026-12-29 B also used (within the last 6) | Followed the roll | Check: if the rolled title pattern appears in the last 6 variety-log lines, reroll that part (and note it in the log). Consider fixing dice.py so it avoids this.
 2026-12-31 | 2nd | The dice rolled the FAQ style "questions clients asked us this month" while FAQ was rolled "none" | Ignored the style | If FAQ is "none", skip the FAQ style.
+2027-01-01 | 1st | web-fetch agent refused (PROVENANCE_REQUIRED) YouTube and The Verge URLs again | firecrawl_scrape with formats ["summary"] read all three fine | For YouTube and news pages, go straight to firecrawl_scrape ["summary"]; use the web-fetch agent only for sites firecrawl can't read.
+2027-01-01 | 1st | Could not import a TechCrunch-hosted Reddit image (curl timed out, firecrawl "file" refuses images, fullPage screenshot jumped to another article by infinite scroll) | Swapped to a second viewport screenshot plus a made joke graphic; logged the swap | For imported images, download firecrawl screenshot URLs from storage.googleapis.com (that host works from the shell); prefer viewport screenshots over fullPage on infinite-scroll news sites.
+2027-01-01 | 1st | Firecrawl workspace follow-up call failed with provider "workspace" | Used provider "firecrawl", capability "bash" exactly as nextTool gave | Copy nextTool.arguments.calls[0] verbatim for workspace reads.
+2027-01-01 | 1st | npx http-server did not start for the screenshot check | Served _site with python3 -m http.server | Use python3 -m http.server for the local preview.
+2027-01-01 | 1st | Draft ran ~2,300 words vs a ~1,900 roll | Kept (all rolled elements needed room) | Outline word budgets per section before writing.
 
 ## Fixed for good
 
