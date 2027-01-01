@@ -208,7 +208,9 @@ Make one cover (1440x810) and as many infographics as the dice roll (1600 wide, 
 
 ## Checks before publishing
 
-- Scan for banned words, em/en dashes and curly quotes. The result must be zero.
+- Run `python3 content-system/check-writing.py src/insights/posts/<slug>.md` on every article (A, B and C). Any FAIL blocks publishing. Fix every WARN unless it comes from a list or table where the pattern is natural, and say so in LESSONS.md.
+- Human-voice pass (Elvis, 2027-01-01: every article must read as written by a person). Reread the whole draft once as a reader, not a writer, and rewrite anything that sounds generated: stock openers and closers, even sentence rhythm, every section ending on a tidy summary, hedging filler, vague praise, lists of three everywhere, and claims without a concrete detail (a name, a number, a date, a thread). Each section should contain something only this article has: our own research, a real example or a specific opinion. Never invent experiences to sound human.
+- Quality bar: the article must meet the house standard (PLAYBOOK, "House standard") and the full-page screenshot must look as good as the three reference posts. Track C is held to exactly the same bar as A and B.
 - Check word count. Every internal link must point to an existing post with draft: false.
 - `npm ci && npm run build` must succeed.
 - Append both entries to `content-system/topic-log.md`: date | track (A/B) | slug | format | subtopic | main keyword.
